@@ -1,0 +1,971 @@
+#EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz" x-tvg-url="https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ca.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz"
+#PLAYLIST:Daryl TV
+#EXTINF:-1 tvg-id="66ed3eb27358ce000830df49" tvg-chno="101" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/66ed3eb27358ce000830df49/colorLogoPNG.png" group-title="Fights",101 UFC
+#DESC:MMA | Great UFC fights, The Ultimate Fighter and the best of PRIDE
+https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6785867ad3749c9bdd4d2ed1" tvg-chno="102" tvg-name="ONE Championship (Muay Thai)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a3b45d90-8290-4886-8017-d55ed6517f6c/ONE_1500x1000_for_dark_bgd_-_Eddie_Hunter-HigginsRDX.png" group-title="Fights",102 ONE Championship (Muay Thai)
+#DESC:Muay Thai and MMA | Fight nights from Asia: Muay Thai, kickboxing and MMA
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6785867ad3749c9bdd4d2ed1/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61f04d2bb01a6e8df3f72902" tvg-chno="103" tvg-name="Boxing and Bare Knuckle (Swerve)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa449194-1789-42d6-8a03-55ef1e991c40/PLEX_1500x1000_Logo_Dark.png" group-title="Fights",103 Boxing and Bare Knuckle (Swerve)
+#DESC:Mixed fights | Boxing, MMA, bare knuckle, Muay Thai and Karate Combat
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61f04d2bb01a6e8df3f72902/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="USAJ3504705A" tvg-chno="104" tvg-name="Bare Knuckle and MMA (Stadium)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504705A_20260421T142959SQUARE.png" group-title="Fights",104 Bare Knuckle and MMA (Stadium)
+#DESC:Bare knuckle and MMA | BKFC bare knuckle, PFL fights and other sports
+https://jmp2.uk/stvp-USAJ3504705A?f=.m3u8
+#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8" tvg-chno="105" tvg-name="Bellator MMA" tvg-logo="https://images.pluto.tv/channels/5ebc8688f3697d00072f7cf8/colorLogoPNG.png" group-title="Fights",105 Bellator MMA
+#DESC:MMA | Full Bellator fight cards
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-643f0ecd76de2b4015ae6c01" tvg-chno="106" tvg-name="PFL MMA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Fights",106 PFL MMA
+#DESC:MMA | PFL fight cards and fighter highlights
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-643f0ecd76de2b4015ae6c01/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63f914bffe2c3d32e1a7929f" tvg-chno="107" tvg-name="GLORY Kickboxing" tvg-logo="https://provider-static.plex.tv/epg/cms/production/24dfa4e0-5cba-4f17-afce-f325404ba01a/GLORY_Logo_Light_Nicholas_Olsen.png" group-title="Fights",107 GLORY Kickboxing
+#DESC:Kickboxing | Full GLORY kickboxing events
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63f914bffe2c3d32e1a7929f/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="108" tvg-name="HBO Boxing" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2205acfa-68f4-4787-a9f5-0fdaa51a1922/HBOBoxing_Logo_Dark_1500x1000.png" group-title="Fights",108 HBO Boxing
+#DESC:Boxing | Replays of big HBO fights
+https://live-manifest.production-public.tubi.io/live/9fe78734-1db2-49b4-af7b-3c89f5f256ad/playlist.m3u8
+#EXTINF:-1 tvg-id="64d160f53c785e0008df525e" tvg-chno="109" tvg-name="Top Rank Classic Boxing" tvg-logo="https://images.pluto.tv/channels/64d160f53c785e0008df525e/colorLogoPNG.png" group-title="Fights",109 Top Rank Classic Boxing
+#DESC:Boxing | Famous old fights, including Tyson and Ali
+https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8
+#EXTINF:-1 tvg-id="649b6898f2ec0000081a9460" tvg-chno="110" tvg-name="DAZN Boxing" tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="Fights",110 DAZN Boxing
+#DESC:Boxing | Big recent boxing cards and highlights
+https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
+#EXTINF:-1 tvg-id="none-FightTV1080p" tvg-chno="111" tvg-name="Fight TV Boxing" tvg-logo="https://jackiehex.github.io/daryltv/logos/fight-tv-boxing.png" group-title="Fights",111 Fight TV Boxing
+#DESC:Boxing | Boxing around the clock
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/manifest.m3u8
+#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-chno="112" tvg-name="TVS Classic Boxing" tvg-logo="https://i.imgur.com/30ZoF75.png" group-title="Fights",112 TVS Classic Boxing
+#DESC:Boxing | Old boxing matches
+https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
+#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-chno="113" tvg-name="Boxing MMA and Wrestling (FITE)" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Fights",113 Boxing MMA and Wrestling (FITE)
+#DESC:Mixed fights | Boxing, MMA and wrestling
+https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+#EXTINF:-1 tvg-id="b4273871759a5631bd536d2214f175e5" tvg-chno="114" tvg-name="Armored MMA (Fubo Sports)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b4273871759a5631bd536d2214f175e5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1761774127737_Roku-FSN-Logo-efefef.png" group-title="Fights",114 Armored MMA (Fubo Sports)
+#DESC:Mixed fights | Fighters in full steel armour with swords and axes in a cage, plus other sports and sports talk
+https://jmp2.uk/rok-b4273871759a5631bd536d2214f175e5.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5fd115bdb7ef8d002dcf1820" tvg-chno="115" tvg-name="Canadian MMA (Hard Knocks)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png" group-title="Fights",115 Canadian MMA (Hard Knocks)
+#DESC:MMA | Canadian MMA, Bodog Fight and Karate Combat
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fd115bdb7ef8d002dcf1820/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CA4600017KV" tvg-chno="116" tvg-name="Combate Global MMA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4600017KV_20260421T140813SQUARE.png" group-title="Fights",116 Combate Global MMA
+#DESC:MMA | Up-and-coming MMA fighters, in English
+https://jmp2.uk/stvp-CA4600017KV?f=.m3u8
+#EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-chno="117" tvg-name="MMA-TV" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Fights",117 MMA-TV
+#DESC:MMA | Cage fighting all day and night
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-id="none-ChannelFight1080p" tvg-chno="118" tvg-name="Mixed Fights (Channel Fight)" tvg-logo="https://jackiehex.github.io/daryltv/logos/mixed-fights.png" group-title="Fights",118 Mixed Fights (Channel Fight)
+#DESC:Mixed fights | Fights of different kinds, all day and night
+https://d15wqvt0xm15k4.cloudfront.net/scheduler/scheduleMaster/266.m3u8
+#EXTINF:-1 tvg-id="none-TheGrapplingNetwork1080p" tvg-chno="119" tvg-name="The Grappling Network" tvg-logo="https://jackiehex.github.io/daryltv/logos/grappling.png" group-title="Fights",119 The Grappling Network
+#DESC:Grappling | Wrestling holds and submissions
+https://d1vwakhda3vp6p.cloudfront.net/scheduler/scheduleMaster/236.m3u8
+#EXTINF:-1 tvg-id="none-SFTCombat720p" tvg-chno="120" tvg-name="SFT Combat (Brazil)" tvg-logo="https://jackiehex.github.io/daryltv/logos/sft-combat.png" group-title="Fights",120 SFT Combat (Brazil)
+#DESC:MMA | Brazilian MMA and stand-up fighting
+https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
+#EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-chno="121" tvg-name="DAZN Combat (France)" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" group-title="Fights",121 DAZN Combat (France)
+#DESC:Mixed fights | Fight sports from France
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 tvg-id="685aaec481c345899e4458bb" tvg-chno="122" tvg-name="Dominance FC TV (Germany)" tvg-logo="https://images.pluto.tv/channels/685aaec481c345899e4458bb/colorLogoPNG_1750773594287.png" group-title="Fights",122 Dominance FC TV (Germany)
+#DESC:MMA | Fight events from Germany
+https://jmp2.uk/plu-685aaec481c345899e4458bb.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-644b13a3a1c0a5b2024c8403" tvg-chno="123" tvg-name="Strongman Champions" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" group-title="Fights",123 Strongman Champions
+#DESC:Strongman | Giants lifting and pulling heavy things
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-644b13a3a1c0a5b2024c8403/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-633239caa6615514fb78ecf3" tvg-chno="124" tvg-name="Unusual Sports (Unbeaten)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e98b8325-c421-44e7-81c8-0b6a2c4f7505/Unbeaten_logo_dark_-_Sam_Neazi.png" group-title="Fights",124 Unusual Sports (Unbeaten)
+#DESC:Mixed sports | Unusual sports, with some MMA and fight shows
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-633239caa6615514fb78ecf3/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="62ea4dadce395f0007086df2" tvg-chno="125" tvg-name="TNA Wrestling" tvg-logo="https://images.pluto.tv/channels/62ea4dadce395f0007086df2/colorLogoPNG.png" group-title="Fights",125 TNA Wrestling
+#DESC:Wrestling | More than 20 years of TNA matches
+https://jmp2.uk/plu-62ea4dadce395f0007086df2.m3u8
+#EXTINF:-1 tvg-id="68c820525ec82769fdfcd104" tvg-chno="126" tvg-name="Wrestling Legends TV" tvg-logo="https://images.pluto.tv/channels/68c820525ec82769fdfcd104/colorLogoPNG_1765359753710.png" group-title="Fights",126 Wrestling Legends TV
+#DESC:Wrestling | Life stories and rivalries of the big WWE names
+https://jmp2.uk/plu-68c820525ec82769fdfcd104.m3u8
+#EXTINF:-1 tvg-id="8346c21c4b5b032cca68a74933e7642b" tvg-chno="127" tvg-name="AEW Wrestling" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346c21c4b5b032cca68a74933e7642b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1779304614728_all_elite_wrestling_logo_hud.png" group-title="Fights",127 AEW Wrestling
+#DESC:Wrestling | Full AEW wrestling shows
+https://jmp2.uk/rok-8346c21c4b5b032cca68a74933e7642b.m3u8
+#EXTINF:-1 tvg-id="6a30478d0be0264f4a4e227c" tvg-chno="128" tvg-name="WWE NXT" tvg-logo="https://images.pluto.tv/channels/6a30478d0be0264f4a4e227c/colorLogoPNG_1789664021838.png" group-title="Fights",128 WWE NXT
+#DESC:Wrestling | WWE's younger wrestlers
+https://jmp2.uk/plu-6a30478d0be0264f4a4e227c.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67a1a8ef2358ef4dd5c3018e" tvg-chno="129" tvg-name="Lucha Plus (Spanish)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png" group-title="Fights",129 Lucha Plus (Spanish)
+#DESC:Mexican wrestling | Masked wrestlers. In Spanish
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67a1a8ef2358ef4dd5c3018e/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CA46000098X" tvg-chno="130" tvg-name="Combate Global (Spanish)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA46000098X_20260421T140809SQUARE.png" group-title="Fights",130 Combate Global (Spanish)
+#DESC:MMA | MMA fights. In Spanish
+https://jmp2.uk/stvp-CA46000098X?f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5eea605474085f0040ddc770" tvg-chno="201" tvg-name="Old Kung Fu Movies (Wu Tang)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wu-tang-collection.png" group-title="Kung Fu",201 Old Kung Fu Movies (Wu Tang)
+#DESC:Kung fu movies | Old-school kung fu and ninja movies
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5eea605474085f0040ddc770/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-687e47c33f6f86f29359b2c7" tvg-chno="202" tvg-name="80s and 90s Hong Kong Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/83976408-3f6b-4f5b-9359-9c1e140a7cec/HKFC_Logo_Dark_-_Paige_Sherman.png" group-title="Kung Fu",202 80s and 90s Hong Kong Movies
+#DESC:Hong Kong movies | 80s and 90s Hong Kong cop and kung fu movies
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-687e47c33f6f86f29359b2c7/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" tvg-chno="203" tvg-name="Martial Arts Movies (Flicks of Fury)" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Kung Fu",203 Martial Arts Movies (Flicks of Fury)
+#DESC:Martial arts movies | Martial arts movies from Asia and Hollywood, all day and night
+https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f64c4ef35f612003f6ffe30" tvg-chno="204" tvg-name="Asian Action Movies (Hi-YAH!)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/hi-yah!_logo.png" group-title="Kung Fu",204 Asian Action Movies (Hi-YAH!)
+#DESC:Asian action movies | Kung fu and Asian action, from classics to brand new
+https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="none-KungFu1080p" tvg-chno="205" tvg-name="Kung Fu Movies (Kung Fu+)" tvg-logo="https://jackiehex.github.io/daryltv/logos/kung-fu.png" group-title="Kung Fu",205 Kung Fu Movies (Kung Fu+)
+#DESC:Kung fu movies | Kung fu movies all day and night
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6838eb6a38304666c89d4e3d" tvg-chno="206" tvg-name="Asian Action Movies 2 (Amasian)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/464ba63c-620f-4b2b-8de3-e69c3bc3ee4e/Amasian_TV_logo_dark_-_Jason_Hwang.png" group-title="Kung Fu",206 Asian Action Movies 2 (Amasian)
+#DESC:Asian action movies | Asian action. Some in English, some with English subtitles
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6838eb6a38304666c89d4e3d/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a2073286c6354dc02aa8c97" tvg-chno="207" tvg-name="Into the Badlands" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9fe25501-21e0-41be-97cb-81ce4fd17afc/Stories_ByAMC05fe66edb398fa8a4ee7debc208cf271Color.png" group-title="Kung Fu",207 Into the Badlands
+#DESC:Martial arts series | Warriors and sword fights
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a2073286c6354dc02aa8c97/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7" tvg-chno="208" tvg-name="TVB Hong Kong Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bbaed7c4-c113-49e9-900b-aa96efdc8a8a/TVB_Pearl_Horizontal__White__-_Angus_Yip.png" group-title="Kung Fu",208 TVB Hong Kong Drama
+#DESC:Hong Kong series | Undercover cops and sword fighters. May not be in English
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0" tvg-chno="301" tvg-name="Gunsmoke" tvg-logo="https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png" group-title="Westerns",301 Gunsmoke
+#DESC:Western series | Marshal Matt Dillon keeps the peace in Dodge City
+https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
+#EXTINF:-1 tvg-id="696e647b07ea70192d49f6a5" tvg-chno="302" tvg-name="Bonanza" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Westerns",302 Bonanza
+#DESC:Western series | The Cartwright family on the Ponderosa ranch
+https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
+#EXTINF:-1 tvg-id="65660223635c3c00086c2578" tvg-chno="303" tvg-name="Rawhide" tvg-logo="https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png" group-title="Westerns",303 Rawhide
+#DESC:Western series | Clint Eastwood on the cattle drives
+https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64f123008d44f2871135a905" tvg-chno="304" tvg-name="The Rifleman" tvg-logo="https://provider-static.plex.tv/epg/cms/production/879e9488-eb8c-4cc2-948a-f896c1326f94/FilmRise_TheRifleman_FullColor_LogoRDX.png" group-title="Westerns",304 The Rifleman
+#DESC:Western series | Chuck Connors as a rancher and dead shot
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64f123008d44f2871135a905/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="6aeb236892aa8f3b1f1bfdd9" tvg-chno="305" tvg-name="The Lone Ranger" tvg-logo="https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png" group-title="Westerns",305 The Lone Ranger
+#DESC:Western series | A masked lawman and his partner Tonto fight outlaws
+https://jmp2.uk/plu-6aeb236892aa8f3b1f1bfdd9.m3u8
+#EXTINF:-1 tvg-id="6a56add5f7dc4ada892d374b" tvg-chno="306" tvg-name="The Wild Wild West" tvg-logo="https://images.pluto.tv/channels/6a56add5f7dc4ada892d374b/colorLogoPNG_1784069781833.png" group-title="Westerns",306 The Wild Wild West
+#DESC:Western series | Secret agents in the Old West
+https://jmp2.uk/plu-6a56add5f7dc4ada892d374b.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61ddcc6023daf618ed44c29f" tvg-chno="307" tvg-name="Wanted Dead or Alive" tvg-logo="https://provider-static.plex.tv/epg/cms/production/94c5a66f-c118-4d32-b8cf-fbed9e1dd454/WantedDeadorAlive_15000x1000_darkbgd.png" group-title="Westerns",307 Wanted Dead or Alive
+#DESC:Western series | Steve McQueen as a bounty hunter
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61ddcc6023daf618ed44c29f/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="5e8df4bc16e34700077e77d3" tvg-chno="308" tvg-name="Have Gun Will Travel" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="Westerns",308 Have Gun Will Travel
+#DESC:Western series | Paladin, the gunfighter for hire
+https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
+#EXTINF:-1 tvg-id="62b97c5f0d8c8e0007cf48b9" tvg-chno="309" tvg-name="Wyatt Earp" tvg-logo="https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png" group-title="Westerns",309 Wyatt Earp
+#DESC:Western series | The life and legend of Wyatt Earp
+https://jmp2.uk/plu-62b97c5f0d8c8e0007cf48b9.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6674b68af04cf4bb9233c916" tvg-chno="310" tvg-name="Death Valley Days" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2194eb4-c78d-4502-a3ab-616eb2624c7d/FilmRise_DeathValleyDays_White_LogoRDX.png" group-title="Westerns",310 Death Valley Days
+#DESC:Western series | Short stories from the Old West
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6674b68af04cf4bb9233c916/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="6aeb23543c78e938a844472a" tvg-chno="311" tvg-name="Little House on the Prairie" tvg-logo="https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png" group-title="Westerns",311 Little House on the Prairie
+#DESC:Family series | The Ingalls family on their farm
+https://jmp2.uk/plu-6aeb23543c78e938a844472a.m3u8
+#EXTINF:-1 tvg-id="66dad50215d2c60008d7afbd" tvg-chno="312" tvg-name="40s to 60s Western Movies" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Westerns",312 40s to 60s Western Movies
+#DESC:Western movies | Hollywood cowboy movies from the 40s to the 60s, and the singing cowboys
+https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
+#EXTINF:-1 tvg-id="61f33318210549000806a530" tvg-chno="313" tvg-name="60s and 70s Western Movies" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Westerns",313 60s and 70s Western Movies
+#DESC:Western movies | More classic cowboy movies, mostly from the 60s and 70s
+https://jmp2.uk/plu-61f33318210549000806a530.m3u8
+#EXTINF:-1 tvg-id="5b4e94282d4ec87bdcbb87cd" tvg-chno="314" tvg-name="Western Movies" tvg-logo="https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png" group-title="Westerns",314 Western Movies
+#DESC:Western movies | Cowboy movies all day, old and newer
+https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
+#EXTINF:-1 tvg-id="62bdacc96a3751000811842d" tvg-chno="315" tvg-name="Western TV Shows" tvg-logo="https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png" group-title="Westerns",315 Western TV Shows
+#DESC:Western series | Old cowboy TV series, like The Rifleman
+https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8
+#EXTINF:-1 tvg-id="5d4bdb635ce813b38639e6a3" tvg-chno="316" tvg-name="Western Movies and TV Shows" tvg-logo="https://images.pluto.tv/channels/5d4bdb635ce813b38639e6a3/colorLogoPNG.png" group-title="Westerns",316 Western Movies and TV Shows
+#DESC:Movies and series | Cowboy movies and western TV series
+https://jmp2.uk/plu-5d4bdb635ce813b38639e6a3.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63489a771159f6a5ce819b7b" tvg-chno="317" tvg-name="Spaghetti Westerns" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0572c2c0-36cd-432f-8f7c-eabecb83f553/Grjngo-Westernfilme_logo_light_-_Toni_Newesil.png" group-title="Westerns",317 Spaghetti Westerns
+#DESC:Western movies | Italian-made westerns
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63489a771159f6a5ce819b7b/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="none-CowboyMovieChannel1080p" tvg-chno="318" tvg-name="Cowboy Movies" tvg-logo="https://jackiehex.github.io/daryltv/logos/cowboy-movies.png" group-title="Westerns",318 Cowboy Movies
+#DESC:Western movies | Cowboy movies all day and night
+https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="TVSWesternMovie.us@SD" tvg-chno="319" tvg-name="Old Western Movies (TVS)" tvg-logo="https://i.imgur.com/dwr98qb.png" group-title="Westerns",319 Old Western Movies (TVS)
+#DESC:Western movies | Old westerns. The picture is not very sharp
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6196c9241d310bf925e02616" tvg-chno="320" tvg-name="30s and 40s Westerns (Lone Star)" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="Westerns",320 30s and 40s Westerns (Lone Star)
+#DESC:Western movies | Black-and-white westerns from the 30s and 40s
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6196c9241d310bf925e02616/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="321" tvg-name="Western TV Shows 2 (Wild West TV)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/784c9019-45ca-4a32-a4b2-32dbd060fdd7/WildWestTV_TT_1500x1000STACKED_COLOREDRDX.png" group-title="Westerns",321 Western TV Shows 2 (Wild West TV)
+#DESC:Western series | Old cowboy TV shows
+https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="8346cc0f3d415e39875fca80b67fd951" tvg-chno="322" tvg-name="Wagon Train and Laramie" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346cc0f3d415e39875fca80b67fd951/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1701820121460_Universal-Western-ROKU-HUD-LOGO-260x147.png" group-title="Westerns",322 Wagon Train and Laramie
+#DESC:Western series | Old cowboy series, like Wagon Train and Laramie
+https://jmp2.uk/rok-8346cc0f3d415e39875fca80b67fd951.m3u8
+#EXTINF:-1 tvg-id="923cd8e7aa1e5a5898aad41fdf6a0f0f" tvg-chno="323" tvg-name="Western TV Shows 3 (Grit Xtra)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/923cd8e7aa1e5a5898aad41fdf6a0f0f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1666130988945_GRITX_HUD_EFEFEF.png" group-title="Westerns",323 Western TV Shows 3 (Grit Xtra)
+#DESC:Western series | Old cowboy series, like Bat Masterson and The Rifleman
+https://jmp2.uk/rok-923cd8e7aa1e5a5898aad41fdf6a0f0f.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f05" tvg-chno="324" tvg-name="Western TV Shows 4 (FilmRise)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/924cac96-f0da-4eea-aab9-87c708a87f99/FilmRise_Western_1500x1000_Light_Logo.png" group-title="Westerns",324 Western TV Shows 4 (FilmRise)
+#DESC:Western series | Old cowboy series, like The Rifleman
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f05/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66fd3a76216b603e031725fc" tvg-chno="325" tvg-name="Western Movies and History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6a9af29-de3a-4b62-ae0d-29514322a6ae/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="Westerns",325 Western Movies and History
+#DESC:Western mix | Western movies, history and cowboy life
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66fd3a76216b603e031725fc/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b" tvg-chno="326" tvg-name="Rodeo (Cowboy+)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9129e12-83ad-45ee-9429-6ad91a9041d6/C_S_WhiteLogo_1500x1000.png" group-title="Westerns",326 Rodeo (Cowboy+)
+#DESC:Rodeo | Rodeo and cowboy sports
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="6a2b0f2509705ebdf781231d" tvg-chno="327" tvg-name="Dr. Quinn Medicine Woman" tvg-logo="https://images.pluto.tv/channels/6a2b0f2509705ebdf781231d/colorLogoPNG_1782946772357.png" group-title="Westerns",327 Dr. Quinn Medicine Woman
+#DESC:Western series | A woman doctor in a frontier town
+https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
+#EXTINF:-1 tvg-id="5ca525b650be2571e3943c63" tvg-chno="401" tvg-name="80s Hit Movies" tvg-logo="https://images.pluto.tv/channels/5ca525b650be2571e3943c63/colorLogoPNG.png" group-title="Action",401 80s Hit Movies
+#DESC:Movies | Hit movies from the 80s: action, comedy and thrillers
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:-1 tvg-id="5f4d878d3d19b30007d2e782" tvg-chno="402" tvg-name="70s Movies" tvg-logo="https://images.pluto.tv/channels/5f4d878d3d19b30007d2e782/colorLogoPNG.png" group-title="Action",402 70s Movies
+#DESC:Movies | Movies from the 70s: tough action, crime and science fiction
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
+#EXTINF:-1 tvg-id="69a9ae4d3bd16a4ed04240d7" tvg-chno="403" tvg-name="70s and 80s Action Movies" tvg-logo="https://images.pluto.tv/channels/69a9ae4d3bd16a4ed04240d7/colorLogoPNG_1774879695281.png" group-title="Action",403 70s and 80s Action Movies
+#DESC:Movies | Tough-guy movies from the 70s and 80s: war, revenge and shootouts
+https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8
+#EXTINF:-1 tvg-id="561d7d484dc7c8770484914a" tvg-chno="404" tvg-name="Big Action Movies" tvg-logo="https://images.pluto.tv/channels/561d7d484dc7c8770484914a/colorLogoPNG.png" group-title="Action",404 Big Action Movies
+#DESC:Movies | Big Hollywood action: soldiers, gunfights and explosions
+https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
+#EXTINF:-1 tvg-id="66d717d2abec540008ba7ec4" tvg-chno="405" tvg-name="The A-Team" tvg-logo="https://images.pluto.tv/channels/66d717d2abec540008ba7ec4/colorLogoPNG_1787911717842.png" group-title="Action",405 The A-Team
+#DESC:Series | Four ex-soldiers on the run help people in trouble
+https://jmp2.uk/plu-66d717d2abec540008ba7ec4.m3u8
+#EXTINF:-1 tvg-id="6a6a16539547fd4fec08fa33" tvg-chno="406" tvg-name="Knight Rider" tvg-logo="https://images.pluto.tv/channels/6a6a16539547fd4fec08fa33/colorLogoPNG_1788172759074.png" group-title="Action",406 Knight Rider
+#DESC:Series | A crime fighter and his talking car
+https://jmp2.uk/plu-6a6a16539547fd4fec08fa33.m3u8
+#EXTINF:-1 tvg-id="68503d585965a2fd49fc2f0b" tvg-chno="407" tvg-name="MacGyver" tvg-logo="https://images.pluto.tv/channels/68503d585965a2fd49fc2f0b/colorLogoPNG_1750164241502.png" group-title="Action",407 MacGyver
+#DESC:Series | He gets out of anything with a pocket knife
+https://jmp2.uk/plu-68503d585965a2fd49fc2f0b.m3u8
+#EXTINF:-1 tvg-id="69aee8a1acb7eb0bb68df641" tvg-chno="408" tvg-name="MacGyver and Hawaii Five-0" tvg-logo="https://images.pluto.tv/channels/69aee8a1acb7eb0bb68df641/colorLogoPNG_1774899454178.png" group-title="Action",408 MacGyver and Hawaii Five-0
+#DESC:Series | MacGyver and the original Hawaii Five-0
+https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
+#EXTINF:-1 tvg-id="6aeb2361201a26e8b11dae9e" tvg-chno="409" tvg-name="The A-Team and Emergency!" tvg-logo="https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png" group-title="Action",409 The A-Team and Emergency!
+#DESC:Series | The A-Team, plus firefighters and paramedics
+https://jmp2.uk/plu-6aeb2361201a26e8b11dae9e.m3u8
+#EXTINF:-1 tvg-id="654933e253fc970008390114" tvg-chno="410" tvg-name="The A-Team and Emergency! 2" tvg-logo="https://images.pluto.tv/channels/654933e253fc970008390114/colorLogoPNG.png" group-title="Action",410 The A-Team and Emergency! 2
+#DESC:Series | The same two shows on another channel
+https://jmp2.uk/plu-654933e253fc970008390114.m3u8
+#EXTINF:-1 tvg-id="635659445b4c4700076d2ad1" tvg-chno="411" tvg-name="Walker Texas Ranger" tvg-logo="https://images.pluto.tv/channels/635659445b4c4700076d2ad1/colorLogoPNG.png" group-title="Action",411 Walker Texas Ranger
+#DESC:Series | Chuck Norris as a karate-kicking Texas lawman
+https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+#EXTINF:-1 tvg-id="62ea43aa0c43540007f2db96" tvg-chno="412" tvg-name="Mission Impossible" tvg-logo="https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoPNG.png" group-title="Action",412 Mission Impossible
+#DESC:Series | A secret spy team pulls off impossible jobs
+https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8
+#EXTINF:-1 tvg-id="68e38b005c876cf730fcbf0f" tvg-chno="413" tvg-name="Six Million Dollar Man" tvg-logo="https://images.pluto.tv/channels/68e38b005c876cf730fcbf0f/colorLogoPNG_1761687344585.png" group-title="Action",413 Six Million Dollar Man
+#DESC:Series | An injured astronaut, rebuilt with bionic parts, fights crime
+https://jmp2.uk/plu-68e38b005c876cf730fcbf0f.m3u8
+#EXTINF:-1 tvg-id="677fb08f5b68381e2dbfd5af" tvg-chno="414" tvg-name="The Bionic Woman" tvg-logo="https://images.pluto.tv/channels/677fb08f5b68381e2dbfd5af/colorLogoPNG_1762187772931.png" group-title="Action",414 The Bionic Woman
+#DESC:Series | A bionic woman works as a secret agent
+https://jmp2.uk/plu-677fb08f5b68381e2dbfd5af.m3u8
+#EXTINF:-1 tvg-id="68e38b6e20115bbaf9c91083" tvg-chno="415" tvg-name="The Incredible Hulk" tvg-logo="https://images.pluto.tv/channels/68e38b6e20115bbaf9c91083/colorLogoPNG_1761664189516.png" group-title="Action",415 The Incredible Hulk
+#DESC:Series | A scientist turns into a green giant when he gets angry
+https://jmp2.uk/plu-68e38b6e20115bbaf9c91083.m3u8
+#EXTINF:-1 tvg-id="6ae9d1faa0c7adad77acf7e4" tvg-chno="416" tvg-name="Nikita" tvg-logo="https://images.pluto.tv/channels/6ae9d1faa0c7adad77acf7e4/colorLogoPNG_1793728726459.png" group-title="Action",416 Nikita
+#DESC:Series | A trained assassin turns on the people who made her
+https://jmp2.uk/plu-6ae9d1faa0c7adad77acf7e4.m3u8
+#EXTINF:-1 tvg-id="66a105f4a79dea0008aa5e0f" tvg-chno="417" tvg-name="JAG" tvg-logo="https://images.pluto.tv/channels/66a105f4a79dea0008aa5e0f/colorLogoPNG.png" group-title="Action",417 JAG
+#DESC:Series | Navy lawyers solve military crimes
+https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8
+#EXTINF:-1 tvg-id="691d1200c2185a44642f5e7c" tvg-chno="418" tvg-name="Rough Action Movies (El Rey)" tvg-logo="https://images.pluto.tv/channels/691d1200c2185a44642f5e7c/colorLogoPNG_1764783865457.png" group-title="Action",418 Rough Action Movies (El Rey)
+#DESC:Movies | Rough action: commandos, vigilantes and gunfights
+https://jmp2.uk/plu-691d1200c2185a44642f5e7c.m3u8
+#EXTINF:-1 tvg-id="68487fb3f212bedacf5a53e3" tvg-chno="419" tvg-name="Heist and Gangster Movies" tvg-logo="https://images.pluto.tv/channels/68487fb3f212bedacf5a53e3/colorLogoPNG_1749846553889.png" group-title="Action",419 Heist and Gangster Movies
+#DESC:Movies | Newer crime and heist movies, gangsters and dirty cops
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2" tvg-chno="420" tvg-name="Wild Action and Cult Movies" tvg-logo="https://images.pluto.tv/channels/5c665db3e6c01b72c4977bc2/colorLogoPNG.png" group-title="Action",420 Wild Action and Cult Movies
+#DESC:Movies | Wild, over-the-top action and science fiction with a big following
+https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66be944f8711311880995280" tvg-chno="421" tvg-name="Old Action and War Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c94e3220-9a45-42e9-8bdb-01fc43e0f27c/white_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png" group-title="Action",421 Old Action and War Movies
+#DESC:Movies | Older action, war and adventure movies
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66be944f8711311880995280/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65ddf33acf4a43f7017f31c4" tvg-chno="422" tvg-name="More Action Movies (FilmRise)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b050a3ca-7e33-401b-a4ec-bb0cdd941aa4/FilmRise_Action_1500x1000_Light_Logo.png" group-title="Action",422 More Action Movies (FilmRise)
+#DESC:Movies | Lesser-known action movies, some of them Asian
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33acf4a43f7017f31c4/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="62ea3c2e4823db00072788ed" tvg-chno="423" tvg-name="New Action Movies" tvg-logo="https://images.pluto.tv/channels/62ea3c2e4823db00072788ed/colorLogoPNG.png" group-title="Action",423 New Action Movies
+#DESC:Movies | Action movies from recent years
+https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+#EXTINF:-1 tvg-id="none-BestActionTV1080p" tvg-chno="424" tvg-name="Action Movies All Day" tvg-logo="https://jackiehex.github.io/daryltv/logos/action-movies.png" group-title="Action",424 Action Movies All Day
+#DESC:Movies | Action movies all day and night
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8
+#EXTINF:-1 tvg-id="Charge.us@SD" tvg-chno="425" tvg-name="Action Movies and TV (Charge!)" tvg-logo="https://i.imgur.com/1rxmu2u.png" group-title="Action",425 Action Movies and TV (Charge!)
+#DESC:Movies and series | Action movies and TV shows
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1 tvg-id="c5cbd4129753f5732d7160596440404f" tvg-chno="426" tvg-name="Movie Hub Action" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5cbd4129753f5732d7160596440404f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1741793611093_Movie_Hub_Action_260x147.png" group-title="Action",426 Movie Hub Action
+#DESC:Movies | Big Hollywood action movies, like Predator and Crimson Tide
+https://jmp2.uk/rok-c5cbd4129753f5732d7160596440404f.m3u8
+#EXTINF:-1 tvg-id="617b37b361e0fd0008cfd8c5" tvg-chno="427" tvg-name="Action and Sci-Fi Movies" tvg-logo="https://images.pluto.tv/channels/617b37b361e0fd0008cfd8c5/colorLogoPNG_1731837948814.png" group-title="Action",427 Action and Sci-Fi Movies
+#DESC:Movies | Big action mixed with science fiction, like Total Recall
+https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8
+#EXTINF:-1 tvg-id="5b4e69e08291147bd04a9fd7" tvg-chno="428" tvg-name="Thriller Movies" tvg-logo="https://images.pluto.tv/channels/5b4e69e08291147bd04a9fd7/colorLogoPNG.png" group-title="Action",428 Thriller Movies
+#DESC:Thriller movies | Big Hollywood thrillers, like The Fugitive
+https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
+#EXTINF:-1 tvg-id="5dbfedccc563080009b60f4a" tvg-chno="429" tvg-name="Thriller Movies 2" tvg-logo="https://images.pluto.tv/channels/5dbfedccc563080009b60f4a/colorLogoPNG.png" group-title="Action",429 Thriller Movies 2
+#DESC:Thriller movies | More thrillers: murder, danger and people on the run
+https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8
+#EXTINF:-1 tvg-id="6176fd25e83a5f0007a464c9" tvg-chno="430" tvg-name="Lethal Weapon and More (Bounce XL)" tvg-logo="https://images.pluto.tv/channels/6176fd25e83a5f0007a464c9/colorLogoPNG.png" group-title="Action",430 Lethal Weapon and More (Bounce XL)
+#DESC:Movies and series | Action movies and cop shows with Black stars
+https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8
+#EXTINF:-1 tvg-id="e7b30e2a58409242100d0edd2bfebbfd" tvg-chno="431" tvg-name="70s Soul Movies (Pam Grier)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e7b30e2a58409242100d0edd2bfebbfd/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1734494082178_PGSF_HUDAthanasiosTsiris.png" group-title="Action",431 70s Soul Movies (Pam Grier)
+#DESC:70s movies | Tough 70s crime and action movies with Black stars
+https://jmp2.uk/rok-e7b30e2a58409242100d0edd2bfebbfd.m3u8
+#EXTINF:-1 tvg-id="GB2600015OS" tvg-chno="432" tvg-name="Action Movies 2 (Rakuten)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2600015OS_20261102T070534SQUARE.png" group-title="Action",432 Action Movies 2 (Rakuten)
+#DESC:Movies | More action movies, all day and night
+https://jmp2.uk/stvp-GB2600015OS?f=.m3u8
+#EXTINF:-1 tvg-id="6aeb235c505ec141429edae4" tvg-chno="501" tvg-name="Columbo" tvg-logo="https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png" group-title="Crime and Cops",501 Columbo
+#DESC:Detective series | Peter Falk as the rumpled detective who always gets his man
+https://jmp2.uk/plu-6aeb235c505ec141429edae4.m3u8
+#EXTINF:-1 tvg-id="6549341853fc9700083901ac" tvg-chno="502" tvg-name="Columbo 2" tvg-logo="https://images.pluto.tv/channels/6549341853fc9700083901ac/colorLogoPNG.png" group-title="Crime and Cops",502 Columbo 2
+#DESC:Detective series | More Columbo on another channel
+https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8
+#EXTINF:-1 tvg-id="6900997e043e3df1897d017f" tvg-chno="503" tvg-name="Ironside" tvg-logo="https://images.pluto.tv/channels/6900997e043e3df1897d017f/colorLogoPNG_1761664014410.png" group-title="Crime and Cops",503 Ironside
+#DESC:Detective series | A detective who solves cases from his wheelchair
+https://jmp2.uk/plu-6900997e043e3df1897d017f.m3u8
+#EXTINF:-1 tvg-id="63e20bd160bc8f0008b4c949" tvg-chno="504" tvg-name="Perry Mason" tvg-logo="https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png" group-title="Crime and Cops",504 Perry Mason
+#DESC:Courtroom series | The lawyer who finds the real killer
+https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8
+#EXTINF:-1 tvg-id="63da365f60bc8f0008a50f44" tvg-chno="505" tvg-name="Matlock" tvg-logo="https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png" group-title="Crime and Cops",505 Matlock
+#DESC:Courtroom series | Andy Griffith as a sharp defence lawyer
+https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8
+#EXTINF:-1 tvg-id="6aeb2344525f7ccedc0594c5" tvg-chno="506" tvg-name="Murder She Wrote" tvg-logo="https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png" group-title="Crime and Cops",506 Murder She Wrote
+#DESC:Mystery series | Jessica Fletcher solves the murder
+https://jmp2.uk/plu-6aeb2344525f7ccedc0594c5.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0" tvg-chno="507" tvg-name="In The Heat Of The Night" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5124527a-f21e-4f9a-b43a-6275fbf1aae3/ITHOTN_logo_dark_-_Carl_HoffelderRDX.png" group-title="Crime and Cops",507 In The Heat Of The Night
+#DESC:Police series | Police drama in the Deep South
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66f6b6baac1a1890ef197a4b" tvg-chno="508" tvg-name="Hunter" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e34b413-32fc-4600-8b29-94562670814c/Hunter_Logo_Dark.png" group-title="Crime and Cops",508 Hunter
+#DESC:Police series | 80s cop show
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66f6b6baac1a1890ef197a4b/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="666021cccb3ea10008406866" tvg-chno="509" tvg-name="Nash Bridges" tvg-logo="https://images.pluto.tv/channels/666021cccb3ea10008406866/colorLogoPNG.png" group-title="Crime and Cops",509 Nash Bridges
+#DESC:Police series | Don Johnson as a San Francisco cop
+https://jmp2.uk/plu-666021cccb3ea10008406866.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66f6b947515e742745f5ca34" tvg-chno="510" tvg-name="21 Jump Street" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7a60363f-4707-487b-b23c-8bdd105a3319/21JS_Logo_DarkColor.png" group-title="Crime and Cops",510 21 Jump Street
+#DESC:Police series | Young cops undercover in high schools
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66f6b947515e742745f5ca34/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="6ae9d288aae217e85689f5e1" tvg-chno="511" tvg-name="Third Watch" tvg-logo="https://images.pluto.tv/channels/6ae9d288aae217e85689f5e1/colorLogoPNG_1793728985512.png" group-title="Crime and Cops",511 Third Watch
+#DESC:Police series | New York police, firefighters and paramedics
+https://jmp2.uk/plu-6ae9d288aae217e85689f5e1.m3u8
+#EXTINF:-1 tvg-id="696e61287d2afdec4ff2cb75" tvg-chno="512" tvg-name="60s to 80s Detective Shows" tvg-logo="https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png" group-title="Crime and Cops",512 60s to 80s Detective Shows
+#DESC:Detective series | Detective shows from the 60s to the 80s, like The Streets of San Francisco
+https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
+#EXTINF:-1 tvg-id="630f1e6073bd1800082107f0" tvg-chno="513" tvg-name="80s and 90s Cop Shows" tvg-logo="https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png" group-title="Crime and Cops",513 80s and 90s Cop Shows
+#DESC:Police series | Cop shows from the 80s and 90s, like Hunter and The Commish
+https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
+#EXTINF:-1 tvg-id="6ae9d26e426c6f08411649d3" tvg-chno="514" tvg-name="The FBI" tvg-logo="https://images.pluto.tv/channels/6ae9d26e426c6f08411649d3/colorLogoPNG_1793728905372.png" group-title="Crime and Cops",514 The FBI
+#DESC:Police series | The old F.B.I. show
+https://jmp2.uk/plu-6ae9d26e426c6f08411649d3.m3u8
+#EXTINF:-1 tvg-id="5f4d8594eb979c0007706de7" tvg-chno="515" tvg-name="Crime Movies" tvg-logo="https://images.pluto.tv/channels/5f4d8594eb979c0007706de7/colorLogoPNG.png" group-title="Crime and Cops",515 Crime Movies
+#DESC:Movies | Hollywood movies about cops, robbers, gangsters and hit men
+https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
+#EXTINF:-1 tvg-id="6aa2c3d1cb18e0ed0255f8d0" tvg-chno="516" tvg-name="COPS" tvg-logo="https://images.pluto.tv/channels/6aa2c3d1cb18e0ed0255f8d0/colorLogoPNG_1790717127559.png" group-title="Crime and Cops",516 COPS
+#DESC:Real police | Ride along with real police
+https://jmp2.uk/plu-6aa2c3d1cb18e0ed0255f8d0.m3u8
+#EXTINF:-1 tvg-id="62bdaa32a1b2fd00076693e8" tvg-chno="517" tvg-name="FBI Files" tvg-logo="https://images.pluto.tv/channels/62bdaa32a1b2fd00076693e8/colorLogoPNG.png" group-title="Crime and Cops",517 FBI Files
+#DESC:True crime | Real FBI cases, step by step
+https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="518" tvg-name="The FBI: Real Cases" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b8b72c84-e64b-4844-8040-638012257d77/TheFBI_Logo_Dark_1500x1000.png" group-title="Crime and Cops",518 The FBI: Real Cases
+#DESC:True crime | Real FBI stories
+https://amg00136-wbd-amg00136c19-vizio-us-1802.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvfbi-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="62e924f2be69bc0007b7d53d" tvg-chno="519" tvg-name="Unsolved Mysteries" tvg-logo="https://images.pluto.tv/channels/62e924f2be69bc0007b7d53d/colorLogoPNG.png" group-title="Crime and Cops",519 Unsolved Mysteries
+#DESC:True crime | Strange cases with Robert Stack
+https://jmp2.uk/plu-62e924f2be69bc0007b7d53d.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-636d9d2d4ea1109a7d205a70" tvg-chno="520" tvg-name="Real Crime" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b0d345b3-05d6-41d2-82b1-0bfdd351312a/Real_Crime_Logo_White_-_Simon_Tuquabordx2.png" group-title="Crime and Cops",520 Real Crime
+#DESC:True crime | Real cases and life inside prisons
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-636d9d2d4ea1109a7d205a70/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="68c8203efef6d8a2a6f13906" tvg-chno="521" tvg-name="60 Days in Jail" tvg-logo="https://images.pluto.tv/channels/68c8203efef6d8a2a6f13906/colorLogoPNG_1765385204159.png" group-title="Crime and Cops",521 60 Days in Jail
+#DESC:Prison | Volunteers go undercover inside a jail
+https://jmp2.uk/plu-68c8203efef6d8a2a6f13906.m3u8
+#EXTINF:-1 tvg-id="6703a96763292d000836b4fa" tvg-chno="522" tvg-name="Prison and Police Stories" tvg-logo="https://images.pluto.tv/channels/6703a96763292d000836b4fa/colorLogoPNG.png" group-title="Crime and Cops",522 Prison and Police Stories
+#DESC:True crime | Prison, police and murder documentaries
+https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
+#EXTINF:-1 tvg-id="6601948129adfd0008a1c0ba" tvg-chno="523" tvg-name="Crime and Justice" tvg-logo="https://images.pluto.tv/channels/6601948129adfd0008a1c0ba/colorLogoPNG.png" group-title="Crime and Cops",523 Crime and Justice
+#DESC:True crime | Real crimes and how they were solved
+https://jmp2.uk/plu-6601948129adfd0008a1c0ba.m3u8
+#EXTINF:-1 tvg-id="aee4056540505e84a2196b4d2263b745" tvg-chno="524" tvg-name="Chris Hansen True Crime" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/aee4056540505e84a2196b4d2263b745/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1695170771746_Image_HUD_1_Misael_Caraballo.png" group-title="Crime and Cops",524 Chris Hansen True Crime
+#DESC:True crime | Chris Hansen's true crime channel
+https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8
+#EXTINF:-1 tvg-id="CAAJ3400002DI" tvg-chno="525" tvg-name="Law and Crime" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400002DI_20260818T061523SQUARE.png" group-title="Crime and Cops",525 Law and Crime
+#DESC:Real police | Police body cameras, car chases and real crimes
+https://jmp2.uk/stvp-CAAJ3400002DI?f=.m3u8
+#EXTINF:-1 tvg-id="65244c403fd33c0008ffff31" tvg-chno="526" tvg-name="Police Car Chases" tvg-logo="https://images.pluto.tv/channels/65244c403fd33c0008ffff31/colorLogoPNG.png" group-title="Crime and Cops",526 Police Car Chases
+#DESC:Real police | Real police chases, one after another
+https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
+#EXTINF:-1 tvg-id="6aab1ea02cfd341eb5036c5a" tvg-chno="527" tvg-name="Alaska State Troopers" tvg-logo="https://images.pluto.tv/channels/6aab1ea02cfd341eb5036c5a/colorLogoPNG_1791210755629.png" group-title="Crime and Cops",527 Alaska State Troopers
+#DESC:Real police | Police on patrol in the Alaska wilderness
+https://jmp2.uk/plu-6aab1ea02cfd341eb5036c5a.m3u8
+#EXTINF:-1 tvg-id="645518dc5f92519688baed84d025b14e" tvg-chno="528" tvg-name="JAIL" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/645518dc5f92519688baed84d025b14e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1709832057729_JAIL_IMAGE_HUD_2_Meela_Hice.png" group-title="Crime and Cops",528 JAIL
+#DESC:Prison | What really goes on inside a jail
+https://jmp2.uk/rok-645518dc5f92519688baed84d025b14e.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6707dc42da81682f2d1e6846" tvg-chno="529" tvg-name="Sheriffs El Dorado County" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ea9a1621-fb9e-4c60-b8c4-57d57a8a12df/SheriffsElDoradoCounty_Color_Logo_wht_TXT_RDX.png" group-title="Crime and Cops",529 Sheriffs El Dorado County
+#DESC:Real police | Real sheriffs on patrol in California
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6707dc42da81682f2d1e6846/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="5f6b535a278bfe000799484a" tvg-chno="530" tvg-name="Dog the Bounty Hunter" tvg-logo="https://images.pluto.tv/channels/5f6b535a278bfe000799484a/colorLogoPNG.png" group-title="Crime and Cops",530 Dog the Bounty Hunter
+#DESC:Bounty hunting | Dog and his family hunt down people on the run
+https://jmp2.uk/plu-5f6b535a278bfe000799484a.m3u8
+#EXTINF:-1 tvg-id="6960c5a906d76f50db2816dc" tvg-chno="531" tvg-name="Cagney and Lacey" tvg-logo="https://images.pluto.tv/channels/6960c5a906d76f50db2816dc/colorLogoPNG_1767949823270.png" group-title="Crime and Cops",531 Cagney and Lacey
+#DESC:Police series | Two women detectives in New York, from the 80s
+https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
+#EXTINF:-1 tvg-id="68503d3bc692373f0158c43f" tvg-chno="532" tvg-name="Hawaii Five-O" tvg-logo="https://images.pluto.tv/channels/68503d3bc692373f0158c43f/colorLogoPNG_1752574984915.png" group-title="Crime and Cops",532 Hawaii Five-O
+#DESC:Police series | Steve McGarrett in the original 60s and 70s show
+https://jmp2.uk/plu-68503d3bc692373f0158c43f.m3u8
+#EXTINF:-1 tvg-id="6a2b0eab9465b98649cd0d2f" tvg-chno="533" tvg-name="Diagnosis Murder" tvg-logo="https://images.pluto.tv/channels/6a2b0eab9465b98649cd0d2f/colorLogoPNG_1782946685197.png" group-title="Crime and Cops",533 Diagnosis Murder
+#DESC:Mystery series | Dick Van Dyke as a doctor who solves murders
+https://jmp2.uk/plu-6a2b0eab9465b98649cd0d2f.m3u8
+#EXTINF:-1 tvg-id="68758038552299d2b08162e3" tvg-chno="534" tvg-name="Law and Order" tvg-logo="https://images.pluto.tv/channels/68758038552299d2b08162e3/colorLogoPNG_1754039420438.png" group-title="Crime and Cops",534 Law and Order
+#DESC:Police series | New York police catch them, then it goes to court
+https://jmp2.uk/plu-68758038552299d2b08162e3.m3u8
+#EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-chno="601" tvg-name="Harleys and Choppers" tvg-logo="https://i.imgur.com/U6cu5Ms.png" group-title="Bikes and Cars",601 Harleys and Choppers
+#DESC:Motorcycles | Harleys, choppers, hot rods and the people who build them
+https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="69c592dff0f1a7d732dc6e36" tvg-chno="602" tvg-name="Counting Cars" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoPNG_1774557827331.png" group-title="Bikes and Cars",602 Counting Cars
+#DESC:Car shows | Danny Koker's shop, plus Full Custom Garage
+https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
+#EXTINF:-1 tvg-id="5812b3a4249444e05d09cc46" tvg-chno="603" tvg-name="Counting Cars 2" tvg-logo="https://images.pluto.tv/channels/5812b3a4249444e05d09cc46/colorLogoPNG.png" group-title="Bikes and Cars",603 Counting Cars 2
+#DESC:Car shows | Counting Cars and Graveyard Carz
+https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="604" tvg-name="Car Shows (Torque)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/58e9d900-596f-4be9-bb02-8e9d9b8c278d/Torque_channel_logo_4c_2250x1500_-_Laura_ConnollyRDX.png" group-title="Bikes and Cars",604 Car Shows (Torque)
+#DESC:Cars and bikes | Counting Cars and other car shows
+https://c9c2f259.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9ycXVlX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="605" tvg-name="In the Garage" tvg-logo="https://jackiehex.github.io/daryltv/logos/in-the-garage.png" group-title="Bikes and Cars",605 In the Garage
+#DESC:Car shows | Car building and garage shows
+https://live-manifest.production-public.tubi.io/live/2fe3d2d3-5dca-4da5-999f-4fcc54f4a34b/playlist.m3u8
+#EXTINF:-1 tvg-id="CABD1200016E8" tvg-chno="606" tvg-name="Engine Building (POWERNATION)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200016E8_20261013T224434SQUARE.png" group-title="Bikes and Cars",606 Engine Building (POWERNATION)
+#DESC:Mechanics | Building engines, trucks and muscle cars
+https://jmp2.uk/stvp-CABD1200016E8?f=.m3u8
+#EXTINF:-1 tvg-id="CA290000616" tvg-chno="607" tvg-name="Hagerty Barn Finds" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290000616_20260421T140404SQUARE.png" group-title="Bikes and Cars",607 Hagerty Barn Finds
+#DESC:Classic cars | Hunting for old cars hidden in barns
+https://jmp2.uk/stvp-CA290000616?f=.m3u8
+#EXTINF:-1 tvg-id="FastTV.us@SD" tvg-chno="608" tvg-name="MotorTrend" tvg-logo="https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250" group-title="Bikes and Cars",608 MotorTrend
+#DESC:Car shows | Building and racing cars
+https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
+#EXTINF:-1 tvg-id="6400f731d200410008f9b339" tvg-chno="609" tvg-name="Discovery Turbo" tvg-logo="https://images.pluto.tv/channels/6400f731d200410008f9b339/colorLogoPNG_1767979567752.png" group-title="Bikes and Cars",609 Discovery Turbo
+#DESC:Car shows | Custom car and garage shows
+https://jmp2.uk/plu-6400f731d200410008f9b339.m3u8
+#EXTINF:-1 tvg-id="11b69d01eadbc0259b0d05042a49f842" tvg-chno="610" tvg-name="Mecum Car Auctions" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/11b69d01eadbc0259b0d05042a49f842/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1751557780578_MecumTV-Circle-260x147_HUD-01.png" group-title="Bikes and Cars",610 Mecum Car Auctions
+#DESC:Classic cars | Classic cars going under the hammer
+https://jmp2.uk/rok-11b69d01eadbc0259b0d05042a49f842.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37" tvg-chno="611" tvg-name="Cars and Bikes (Speedvision)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eaf0f82d-10b5-4ad5-b673-caeca5180eab/SV_4C_LOGO_LIGHT_1500x1000.png" group-title="Bikes and Cars",611 Cars and Bikes (Speedvision)
+#DESC:Cars and bikes | Cafe Racer, barn finds and trucks
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f0641d0e8ffda004033aff4" tvg-chno="612" tvg-name="Car Racing and Auctions" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5b78a1ca-2f4e-401b-8a7a-3e912ccceb0b/RACER_Select_logo_1500x1000.png" group-title="Bikes and Cars",612 Car Racing and Auctions
+#DESC:Racing | Car auctions, drag cars and racing
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f0641d0e8ffda004033aff4/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="65bcc9c8d77d450008b34c6b" tvg-chno="613" tvg-name="Monster Jam" tvg-logo="https://images.pluto.tv/channels/65bcc9c8d77d450008b34c6b/colorLogoPNG.png" group-title="Bikes and Cars",613 Monster Jam
+#DESC:Monster trucks | Monster trucks crushing things
+https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+#EXTINF:-1 tvg-id="638e10220aa6a6000726979f" tvg-chno="614" tvg-name="Top Gear" tvg-logo="https://images.pluto.tv/channels/638e10220aa6a6000726979f/colorLogoPNG_1756376814913.png" group-title="Bikes and Cars",614 Top Gear
+#DESC:Car show | The British car show
+https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64106a1075be345a863fe0d7" tvg-chno="615" tvg-name="Fifth Gear" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2355a75e-cc71-4f8c-89bb-69587e8e4fc6/5thcd2457359e3d9e7c617b0296c36feb09OG_RDX_Color.png" group-title="Bikes and Cars",615 Fifth Gear
+#DESC:Car show | British car tests
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64106a1075be345a863fe0d7/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CA1700007YN" tvg-chno="616" tvg-name="Funny Car Shows (Donut)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1700007YN_20251125T031020SQUARE.png" group-title="Bikes and Cars",616 Funny Car Shows (Donut)
+#DESC:Car show | Funny shows about cars and engines
+https://jmp2.uk/stvp-CA1700007YN?f=.m3u8
+#EXTINF:-1 tvg-id="GBAI5000001A" tvg-chno="617" tvg-name="Chopper and Car Shows" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAI5000001A_20250107T022644SQUARE.png" group-title="Bikes and Cars",617 Chopper and Car Shows
+#DESC:Bikes and cars | Custom choppers and car building
+https://jmp2.uk/stvp-GBAI5000001A?f=.m3u8
+#EXTINF:-1 tvg-id="GB4000015BP" tvg-chno="618" tvg-name="Graveyard Carz" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4000015BP_20261026T042414SQUARE.png" group-title="Bikes and Cars",618 Graveyard Carz
+#DESC:Car show | Bringing dead muscle cars back to life
+https://jmp2.uk/stvp-GB4000015BP?f=.m3u8
+#EXTINF:-1 tvg-id="CA700002VS" tvg-chno="619" tvg-name="NASCAR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png" group-title="Bikes and Cars",619 NASCAR
+#DESC:Racing | NASCAR races, old and recent
+https://jmp2.uk/stvp-CA700002VS?f=.m3u8
+#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8" tvg-chno="620" tvg-name="Dirt Track Racing (FloRacing)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/58e6bfd1c4819af32ead547dbc82e1f8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1771353198884_FloRacing_HUDLogo.png" group-title="Bikes and Cars",620 Dirt Track Racing (FloRacing)
+#DESC:Racing | Sprint cars and stock cars on dirt tracks
+https://jmp2.uk/rok-58e6bfd1c4819af32ead547dbc82e1f8.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69cab85156654a7a82926dad" tvg-chno="621" tvg-name="Speed Sport" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3897a520-f7e3-44f0-a18c-11687795059f/SPEED_SPORT_1_1500X1000_COLOR_LOGO_FOR_DARK_BACKGROUND.png" group-title="Bikes and Cars",621 Speed Sport
+#DESC:Racing | Car racing of different kinds
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69cab85156654a7a82926dad/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9" tvg-chno="622" tvg-name="Racing America" tvg-logo="https://provider-static.plex.tv/epg/cms/production/58d6bf78-1acf-4d3e-8e82-fdf0f7b5137a/Plex_Logo_Light_1500x1000_-_Jillian_Schwartz.png" group-title="Bikes and Cars",622 Racing America
+#DESC:Racing | Stock car races and racing talk
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="GB500001HY" tvg-chno="623" tvg-name="Highway Thru Hell" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB500001HY_20250107T030655SQUARE.png" group-title="Bikes and Cars",623 Highway Thru Hell
+#DESC:Trucks | Heavy tow trucks clearing wrecks in British Columbia
+https://jmp2.uk/stvp-GB500001HY?f=.m3u8
+#EXTINF:-1 tvg-id="656df2849d5ac400083be647" tvg-chno="624" tvg-name="Trucking Hell" tvg-logo="https://images.pluto.tv/channels/656df2849d5ac400083be647/colorLogoPNG.png" group-title="Bikes and Cars",624 Trucking Hell
+#DESC:Trucks | Heavy tow trucks in Britain
+https://jmp2.uk/plu-656df2849d5ac400083be647.m3u8
+#EXTINF:-1 tvg-id="none-ShootingSportsLife1080p" tvg-chno="701" tvg-name="Guns and Shooting" tvg-logo="https://jackiehex.github.io/daryltv/logos/guns-and-shooting.png" group-title="Fishing and Outdoors",701 Guns and Shooting
+#DESC:Guns, all day | New guns and gear, competition shooting, training, self-defence, hunting and gun history
+https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="CA210000317" tvg-chno="702" tvg-name="MeatEater" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA210000317_20261204T022206SQUARE.png" group-title="Fishing and Outdoors",702 MeatEater
+#DESC:Hunting | Steven Rinella hunts, fishes and cooks
+https://jmp2.uk/stvp-CA210000317?f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67a147a7114554261db9e45d" tvg-chno="703" tvg-name="Game and Fish TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/76978d32-d638-4ef6-a167-a4b87a600f70/Game-Fish-TV_logo_allwhite_-_Daniel_Soane.png" group-title="Fishing and Outdoors",703 Game and Fish TV
+#DESC:Hunting and fishing | Hunting, fishing and cooking wild game
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67a147a7114554261db9e45d/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc" tvg-chno="704" tvg-name="Deer Hunting and Bass Fishing" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png" group-title="Fishing and Outdoors",704 Deer Hunting and Bass Fishing
+#DESC:Hunting and fishing | Deer hunting and bass fishing
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5fd115b8b7ef8d002dcf1817" tvg-chno="705" tvg-name="Guided Hunts (Waypoint)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/waypointtv_logo_dark.png" group-title="Fishing and Outdoors",705 Guided Hunts (Waypoint)
+#DESC:Hunting | Deer camps and guided hunts
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fd115b8b7ef8d002dcf1817/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="OutdoorAmerica.us@SD" tvg-chno="706" tvg-name="Outdoor America" tvg-logo="https://i.imgur.com/UKfimFD.png" group-title="Fishing and Outdoors",706 Outdoor America
+#DESC:Hunting and fishing | Hunting and fishing shows
+https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="6a8d96996d62a56d3bdd959c" tvg-chno="707" tvg-name="Wired2Fish" tvg-logo="https://images.pluto.tv/channels/6a8d96996d62a56d3bdd959c/colorLogoPNG_1789399217901.png" group-title="Fishing and Outdoors",707 Wired2Fish
+#DESC:Fishing | Bass fishing shows and tips
+https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163" tvg-chno="708" tvg-name="Gone Fishing" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e91b406b-11dc-43b4-96eb-a775852a8b98/Gone_Fishing_whiteRDX.png" group-title="Fishing and Outdoors",708 Gone Fishing
+#DESC:Fishing | Fishing trips, many in New Zealand
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="65367e914f123d000877d021" tvg-chno="709" tvg-name="River Monsters" tvg-logo="https://images.pluto.tv/channels/65367e914f123d000877d021/colorLogoPNG.png" group-title="Fishing and Outdoors",709 River Monsters
+#DESC:Fishing | Jeremy Wade hunts giant river fish
+https://jmp2.uk/plu-65367e914f123d000877d021.m3u8
+#EXTINF:-1 tvg-id="6728c561daad7f000881ac83" tvg-chno="710" tvg-name="Wicked Tuna" tvg-logo="https://images.pluto.tv/channels/6728c561daad7f000881ac83/colorLogoPNG_1730725745460.png" group-title="Fishing and Outdoors",710 Wicked Tuna
+#DESC:Fishing | Crews chasing big bluefin tuna
+https://jmp2.uk/plu-6728c561daad7f000881ac83.m3u8
+#EXTINF:-1 tvg-id="6ad7a6a1e341f17f18909399" tvg-chno="711" tvg-name="Deadliest Catch" tvg-logo="https://images.pluto.tv/channels/6ad7a6a1e341f17f18909399/colorLogoPNG_1793383014828.png" group-title="Fishing and Outdoors",711 Deadliest Catch
+#DESC:Tough jobs | Crab boats in rough seas
+https://jmp2.uk/plu-6ad7a6a1e341f17f18909399.m3u8
+#EXTINF:-1 tvg-id="5c393cad2de254456f7ef8c2" tvg-chno="712" tvg-name="Mountain Men" tvg-logo="https://images.pluto.tv/channels/5c393cad2de254456f7ef8c2/colorLogoPNG.png" group-title="Fishing and Outdoors",712 Mountain Men
+#DESC:Living wild | Men who live off the land
+https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
+#EXTINF:-1 tvg-id="6000a6f4c3f8550008fc9b91" tvg-chno="713" tvg-name="Mountain Men 2" tvg-logo="https://images.pluto.tv/channels/6000a6f4c3f8550008fc9b91/colorLogoPNG_1767745185882.png" group-title="Fishing and Outdoors",713 Mountain Men 2
+#DESC:Living wild | Mountain Men and other outdoor shows
+https://jmp2.uk/plu-6000a6f4c3f8550008fc9b91.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65e89d8b982674772f6f1a55" tvg-chno="714" tvg-name="Survivorman" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3c65390b-22d4-46fe-a2e0-7972af2c5e8f/Survivorman-ChannelLogoColorRDX.png" group-title="Fishing and Outdoors",714 Survivorman
+#DESC:Survival | Les Stroud survives alone
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e89d8b982674772f6f1a55/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="653bdb0fbdf3cf00089cc395" tvg-chno="715" tvg-name="Bear Grylls and Adventure" tvg-logo="https://images.pluto.tv/channels/653bdb0fbdf3cf00089cc395/colorLogoPNG.png" group-title="Fishing and Outdoors",715 Bear Grylls and Adventure
+#DESC:Survival | The Island with Bear Grylls, Gold Fever
+https://jmp2.uk/plu-653bdb0fbdf3cf00089cc395.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a10ad97b05301ef36a6a8e6" tvg-chno="716" tvg-name="I Shouldn't Be Alive" tvg-logo="https://provider-static.plex.tv/epg/cms/production/048549fe-9723-418a-be64-e06a2901d377/IShouldntBeAlive_Logo_White_1500x1000_-_Harry_Marshall.png" group-title="Fishing and Outdoors",716 I Shouldn't Be Alive
+#DESC:Survival | True stories of people who barely made it
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a10ad97b05301ef36a6a8e6/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69b16bdf9ce2ee93be911d41" tvg-chno="717" tvg-name="Xtreme Outdoor" tvg-logo="https://provider-static.plex.tv/epg/cms/production/63aea1f7-d0c9-402d-be90-a81a49d3d54a/XtremeOutdoor_channel_logo_4c_1500x1000.png" group-title="Fishing and Outdoors",717 Xtreme Outdoor
+#DESC:Outdoors | Wilderness and outdoor shows
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16bdf9ce2ee93be911d41/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-666e1820ce73ed6023b55a11" tvg-chno="718" tvg-name="Ice Pilots NWT" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2c49fafe-3ddd-443d-bdaa-c2ad358146cf/channel_logo_1500x1000_light.png.png" group-title="Fishing and Outdoors",718 Ice Pilots NWT
+#DESC:Tough jobs | Bush pilots in northern Canada
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e1820ce73ed6023b55a11/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="65c69bf23ef47d0008583967" tvg-chno="719" tvg-name="Ice Road Truckers" tvg-logo="https://images.pluto.tv/channels/65c69bf23ef47d0008583967/colorLogoPNG.png" group-title="Fishing and Outdoors",719 Ice Road Truckers
+#DESC:Tough jobs | Truckers driving on frozen lakes
+https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8
+#EXTINF:-1 tvg-id="6540fe4bbdf3cf0008aa2cdd" tvg-chno="720" tvg-name="Ax Men" tvg-logo="https://images.pluto.tv/channels/6540fe4bbdf3cf0008aa2cdd/colorLogoPNG.png" group-title="Fishing and Outdoors",720 Ax Men
+#DESC:Tough jobs | Logging crews at work
+https://jmp2.uk/plu-6540fe4bbdf3cf0008aa2cdd.m3u8
+#EXTINF:-1 tvg-id="CABA800001IQ" tvg-chno="721" tvg-name="Tough Jobs (Ironboar)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA800001IQ_20261201T053052SQUARE.png" group-title="Fishing and Outdoors",721 Tough Jobs (Ironboar)
+#DESC:Tough jobs | Bush pilots, truckers and hard jobs
+https://jmp2.uk/stvp-CABA800001IQ?f=.m3u8
+#EXTINF:-1 tvg-id="681b196b896dcc617f8558fe" tvg-chno="722" tvg-name="Game Wardens (Rig TV)" tvg-logo="https://images.pluto.tv/channels/681b196b896dcc617f8558fe/colorLogoPNG_1756288013605.png" group-title="Fishing and Outdoors",722 Game Wardens (Rig TV)
+#DESC:Tough jobs | Game wardens, Monster Garage and Jay Leno's Garage
+https://jmp2.uk/plu-681b196b896dcc617f8558fe.m3u8
+#EXTINF:-1 tvg-id="CA1300002XC" tvg-chno="723" tvg-name="Risky Jobs and Rescues" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300002XC_20260421T140243SQUARE.png" group-title="Fishing and Outdoors",723 Risky Jobs and Rescues
+#DESC:Tough jobs | Risky jobs, rescues and border police
+https://jmp2.uk/stvp-CA1300002XC?f=.m3u8
+#EXTINF:-1 tvg-id="5812bcc8237a6ff45d16c407" tvg-chno="724" tvg-name="Treasure Hunts and Auctions (Spike)" tvg-logo="https://images.pluto.tv/channels/5812bcc8237a6ff45d16c407/colorLogoPNG.png" group-title="Fishing and Outdoors",724 Treasure Hunts and Auctions (Spike)
+#DESC:Guy shows | Treasure hunts, storage auctions and hard jobs
+https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
+#EXTINF:-1 tvg-id="CAAJ2700030ON" tvg-chno="725" tvg-name="Skiing and Adventure (Outside TV)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700030ON_20260421T140954SQUARE.png" group-title="Fishing and Outdoors",725 Skiing and Adventure (Outside TV)
+#DESC:Outdoors | Mountain rescues, skiing and adventure
+https://jmp2.uk/stvp-CAAJ2700030ON?f=.m3u8
+#EXTINF:-1 tvg-id="5cabdf1437b88b26947346b2" tvg-chno="726" tvg-name="Backcountry" tvg-logo="https://images.pluto.tv/channels/5cabdf1437b88b26947346b2/colorLogoPNG.png" group-title="Fishing and Outdoors",726 Backcountry
+#DESC:Hunting and survival | Hunting, fishing and survival shows, like Alone
+https://jmp2.uk/plu-5cabdf1437b88b26947346b2.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="727" tvg-name="Duck Hunting TV" tvg-logo="https://jackiehex.github.io/daryltv/logos/duck-hunting.png" group-title="Fishing and Outdoors",727 Duck Hunting TV
+#DESC:Hunting | Duck hunting all day
+https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
+#EXTINF:-1 tvg-id="5f6b54b9e67cf60007d4cef1" tvg-chno="728" tvg-name="Duck Dynasty" tvg-logo="https://images.pluto.tv/channels/5f6b54b9e67cf60007d4cef1/colorLogoPNG.png" group-title="Fishing and Outdoors",728 Duck Dynasty
+#DESC:Family show | The bearded Louisiana family that makes duck calls
+https://jmp2.uk/plu-5f6b54b9e67cf60007d4cef1.m3u8
+#EXTINF:-1 tvg-id="600acaff5f2d6e000745effb" tvg-chno="729" tvg-name="Jade Fever" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png" group-title="Fishing and Outdoors",729 Jade Fever
+#DESC:Tough jobs | A family mining for jade in British Columbia
+https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649" tvg-chno="730" tvg-name="Mega Machines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/368f0a2f-2a0e-4fa5-8704-19a094b408a3/MMC_logo_dark-bg_1500x1000.png" group-title="Fishing and Outdoors",730 Mega Machines
+#DESC:Heavy equipment | Giant diggers, loaders and earth movers at work
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="731" tvg-name="Wild TV" tvg-logo="https://jackiehex.github.io/daryltv/logos/wild-tv.png" group-title="Fishing and Outdoors",731 Wild TV
+#DESC:Hunting | Canadian hunting and outdoor shows
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="732" tvg-name="Hunt Fish TV" tvg-logo="https://jackiehex.github.io/daryltv/logos/hunt-fish.png" group-title="Fishing and Outdoors",732 Hunt Fish TV
+#DESC:Hunting and fishing | Hunting and fishing shows, all day
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
+#EXTINF:-1 tvg-id="5bb3fea0f711fd76340eebff" tvg-chno="801" tvg-name="Tanks and Battles" tvg-logo="https://images.pluto.tv/channels/5bb3fea0f711fd76340eebff/colorLogoPNG.png" group-title="History and War",801 Tanks and Battles
+#DESC:War history | Tank battles and World War II
+https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
+#EXTINF:-1 tvg-id="5a4d35dfa5c02e717a234f86" tvg-chno="802" tvg-name="World War II and More" tvg-logo="https://images.pluto.tv/channels/5a4d35dfa5c02e717a234f86/colorLogoPNG.png" group-title="History and War",802 World War II and More
+#DESC:History | World War II and where things came from
+https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
+#EXTINF:-1 tvg-id="69dd5d7bfcb9bf5e3063cb16" tvg-chno="803" tvg-name="History and Warfare" tvg-logo="https://images.pluto.tv/channels/69dd5d7bfcb9bf5e3063cb16/colorLogoPNG_1778684950927.png" group-title="History and War",803 History and Warfare
+#DESC:War history | Great commanders and battles
+https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97" tvg-chno="804" tvg-name="True History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png" group-title="History and War",804 True History
+#DESC:War history | Vietnam and other wars
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50" tvg-chno="805" tvg-name="History Hit" tvg-logo="https://provider-static.plex.tv/epg/cms/production/122cb7c8-2f6f-429a-8299-e89d9e632925/HistoryHit_Rectangle_colour_1500x1000_logo.png" group-title="History and War",805 History Hit
+#DESC:History | War stories and world history
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6699937717c9985deeb74e39" tvg-chno="806" tvg-name="History Documentaries" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d8ac3d3f-88be-4d2a-89f3-608f02e15728/GetFactual_Dark_Mode_Logordx.png" group-title="History and War",806 History Documentaries
+#DESC:History | History documentaries
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6699937717c9985deeb74e39/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="GB3200005SO" tvg-chno="807" tvg-name="Battles and Revolutions" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3200005SO_20260324T035031SQUARE.png" group-title="History and War",807 Battles and Revolutions
+#DESC:History | Battles, wars and revolutions
+https://jmp2.uk/stvp-GB3200005SO?f=.m3u8
+#EXTINF:-1 tvg-id="GB1200002ON" tvg-chno="808" tvg-name="Treasure Hunters" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1200002ON_20250107T030658SQUARE.png" group-title="History and War",808 Treasure Hunters
+#DESC:History | Treasure hunts and old hideouts
+https://jmp2.uk/stvp-GB1200002ON?f=.m3u8
+#EXTINF:-1 tvg-id="5f21ea08007a49000762d349" tvg-chno="809" tvg-name="Smithsonian Channel" tvg-logo="https://images.pluto.tv/channels/5f21ea08007a49000762d349/colorLogoPNG.png" group-title="History and War",809 Smithsonian Channel
+#DESC:History | America seen from the air, fighter planes and history
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+#EXTINF:-1 tvg-id="6540ff2d770cf1000866b90a" tvg-chno="810" tvg-name="Modern Marvels" tvg-logo="https://images.pluto.tv/channels/6540ff2d770cf1000866b90a/colorLogoPNG.png" group-title="History and War",810 Modern Marvels
+#DESC:How things work | How big machines and inventions work
+https://jmp2.uk/plu-6540ff2d770cf1000866b90a.m3u8
+#EXTINF:-1 tvg-id="6408ae8f9b39550008caf94f" tvg-chno="811" tvg-name="American Pickers" tvg-logo="https://images.pluto.tv/channels/6408ae8f9b39550008caf94f/colorLogoPNG.png" group-title="History and War",811 American Pickers
+#DESC:Antiques | Hunting barns for old bikes, signs and treasure
+https://jmp2.uk/plu-6408ae8f9b39550008caf94f.m3u8
+#EXTINF:-1 tvg-id="62fb9844db5a4a0007ebc2a3" tvg-chno="812" tvg-name="Rust Valley Restorers" tvg-logo="https://images.pluto.tv/channels/62fb9844db5a4a0007ebc2a3/colorLogoPNG.png" group-title="History and War",812 Rust Valley Restorers
+#DESC:Restoring and building | Rust Valley Restorers, Timber Kings, Lost Car Rescue
+https://jmp2.uk/plu-62fb9844db5a4a0007ebc2a3.m3u8
+#EXTINF:-1 tvg-id="64e89cfc9c1e3900084ca663" tvg-chno="813" tvg-name="Mayday Air Disaster" tvg-logo="https://images.pluto.tv/channels/64e89cfc9c1e3900084ca663/colorLogoPNG_1780053268519.png" group-title="History and War",813 Mayday Air Disaster
+#DESC:Plane crashes | What went wrong, and why
+https://jmp2.uk/plu-64e89cfc9c1e3900084ca663.m3u8
+#EXTINF:-1 tvg-id="6319ee0cf78bb10007ee5e6b" tvg-chno="814" tvg-name="World War TV" tvg-logo="https://images.pluto.tv/channels/6319ee0cf78bb10007ee5e6b/colorLogoPNG.png" group-title="History and War",814 World War TV
+#DESC:War history | World War II battles, spies and soldiers
+https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
+#EXTINF:-1 tvg-id="625e8cb585ef320007806caf" tvg-chno="815" tvg-name="Britain at War" tvg-logo="https://images.pluto.tv/channels/625e8cb585ef320007806caf/colorLogoPNG.png" group-title="History and War",815 Britain at War
+#DESC:War history | The Battle of Britain and the Blitz
+https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8
+#EXTINF:-1 tvg-id="6ad9030e9cc13e30e3011217" tvg-chno="816" tvg-name="Pawn Stars" tvg-logo="https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png" group-title="History and War",816 Pawn Stars
+#DESC:Buying and selling | The Las Vegas pawn shop where people bring in odd old things
+https://jmp2.uk/plu-6ad9030e9cc13e30e3011217.m3u8
+#EXTINF:-1 tvg-id="691b012d1148fa1cd8a75d5c" tvg-chno="817" tvg-name="Hardcore Pawn" tvg-logo="https://images.pluto.tv/channels/691b012d1148fa1cd8a75d5c/colorLogoPNG_1776452409517.png" group-title="History and War",817 Hardcore Pawn
+#DESC:Buying and selling | A tough pawn shop in Detroit
+https://jmp2.uk/plu-691b012d1148fa1cd8a75d5c.m3u8
+#EXTINF:-1 tvg-id="6887aaf4e3703b7d42b71a1e" tvg-chno="818" tvg-name="Storage Wars" tvg-logo="https://images.pluto.tv/channels/6887aaf4e3703b7d42b71a1e/colorLogoPNG_1784129527094.png" group-title="History and War",818 Storage Wars
+#DESC:Buying and selling | Bidding on locked storage units without seeing inside
+https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8
+#EXTINF:-1 tvg-id="62ac50e92c48f900071444c9" tvg-chno="819" tvg-name="Auction Hunters" tvg-logo="https://images.pluto.tv/channels/62ac50e92c48f900071444c9/colorLogoPNG.png" group-title="History and War",819 Auction Hunters
+#DESC:Buying and selling | Two men hunt storage units for valuable finds
+https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
+#EXTINF:-1 tvg-id="CABC2300019UD" tvg-chno="901" tvg-name="Real Life Stories (Documentary+)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300019UD_20251110T235241SQUARE.png" group-title="Documentaries",901 Real Life Stories (Documentary+)
+#DESC:Documentaries | Real stories about real people
+https://jmp2.uk/stvp-CABC2300019UD?f=.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="902" tvg-name="VICE" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d2a038b-fd7a-4a79-8c7a-2ce78037ec2d/vice_logo_lightrdx.png" group-title="Documentaries",902 VICE
+#DESC:Documentaries | Crime, drugs, gangs and strange corners of the world
+https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3" tvg-chno="903" tvg-name="CBC Docs" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0d0f5b88-752b-470b-b379-9d5d1d1c6198/CBC-Docs_Plex_LOGO-COL-ON-LIGHT_WHTRed_-_Catherine_CookRDX.png" group-title="Documentaries",903 CBC Docs
+#DESC:Documentaries | Canadian documentaries from the CBC
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f4d" tvg-chno="904" tvg-name="Big Machines (Wonder)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wonder-logo.png" group-title="Documentaries",904 Big Machines (Wonder)
+#DESC:Machines | Military aircraft, fast ships and giant machines
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f4d/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="6ad7a1a6887970b5070d3994" tvg-chno="905" tvg-name="How Its Made" tvg-logo="https://images.pluto.tv/channels/6ad7a1a6887970b5070d3994/colorLogoPNG_1793382321239.png" group-title="Documentaries",905 How Its Made
+#DESC:How things work | How everyday things get made in factories
+https://jmp2.uk/plu-6ad7a1a6887970b5070d3994.m3u8
+#EXTINF:-1 tvg-id="CABA800002RW" tvg-chno="906" tvg-name="Engineering and Factories" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA800002RW_20260421T141109SQUARE.png" group-title="Documentaries",906 Engineering and Factories
+#DESC:How things work | Engineering and huge factories
+https://jmp2.uk/stvp-CABA800002RW?f=.m3u8
+#EXTINF:-1 tvg-id="563a970aa1a1f7fe7c9daad7" tvg-chno="907" tvg-name="Science Shows" tvg-logo="https://images.pluto.tv/channels/563a970aa1a1f7fe7c9daad7/colorLogoPNG.png" group-title="Documentaries",907 Science Shows
+#DESC:Science | Space, meteorites and ancient engineering
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-id="6ad902aca56abdc1eb746638" tvg-chno="908" tvg-name="The UnXplained" tvg-logo="https://images.pluto.tv/channels/6ad902aca56abdc1eb746638/colorLogoPNG_1793041083199.png" group-title="Documentaries",908 The UnXplained
+#DESC:Mysteries | Aliens and unexplained mysteries
+https://jmp2.uk/plu-6ad902aca56abdc1eb746638.m3u8
+#EXTINF:-1 tvg-id="6ad7a32a91d45be5658a50fa" tvg-chno="909" tvg-name="Mysterious Worlds" tvg-logo="https://images.pluto.tv/channels/6ad7a32a91d45be5658a50fa/colorLogoPNG_1793382767636.png" group-title="Documentaries",909 Mysterious Worlds
+#DESC:Mysteries | Mysteries at the Museum
+https://jmp2.uk/plu-6ad7a32a91d45be5658a50fa.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="910" tvg-name="The Repair Shop" tvg-logo="https://jackiehex.github.io/daryltv/logos/repair-shop.png" group-title="Documentaries",910 The Repair Shop
+#DESC:Restoring | Craftsmen fix old family treasures
+https://amg00136-wbd-amg00136c77-vizio-us-9193.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="6887a8fd8e92b5e0a7244e88" tvg-chno="911" tvg-name="Ancient Aliens" tvg-logo="https://images.pluto.tv/channels/6887a8fd8e92b5e0a7244e88/colorLogoPNG_1753992701393.png" group-title="Documentaries",911 Ancient Aliens
+#DESC:Mysteries | Did aliens visit people long ago?
+https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8
+#EXTINF:-1 tvg-id="65cf8ace332fec00081e7ea2" tvg-chno="912" tvg-name="Ghost Hunters" tvg-logo="https://images.pluto.tv/channels/65cf8ace332fec00081e7ea2/colorLogoPNG.png" group-title="Documentaries",912 Ghost Hunters
+#DESC:Ghosts | A team looks for ghosts in old buildings
+https://jmp2.uk/plu-65cf8ace332fec00081e7ea2.m3u8
+#EXTINF:-1 tvg-id="64ff1d92d545e9000877fba4" tvg-chno="913" tvg-name="A Haunting" tvg-logo="https://images.pluto.tv/channels/64ff1d92d545e9000877fba4/colorLogoPNG.png" group-title="Documentaries",913 A Haunting
+#DESC:Ghosts | True ghost stories acted out
+https://jmp2.uk/plu-64ff1d92d545e9000877fba4.m3u8
+#EXTINF:-1 tvg-id="656535fc2c46f30008870fae" tvg-chno="1001" tvg-name="BBC Earth" tvg-logo="https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png" group-title="Discovery and Animals",1001 BBC Earth
+#DESC:Wildlife | BBC wildlife series
+https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
+#EXTINF:-1 tvg-id="66df8a29b25d2b0008fc5fe0" tvg-chno="1002" tvg-name="Love Nature" tvg-logo="https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png" group-title="Discovery and Animals",1002 Love Nature
+#DESC:Wildlife | Animals around the world
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a1609442476ab8600b1841c" tvg-chno="1003" tvg-name="Real Wild" tvg-logo="https://provider-static.plex.tv/epg/cms/production/482fe1d5-fb01-416a-857e-ffbf8b6c8cc8/RealWild_Logo_White_-_Simon_Tuquabo.png" group-title="Discovery and Animals",1003 Real Wild
+#DESC:Wildlife | Wildlife documentaries
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a1609442476ab8600b1841c/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6615360a8423b8d7e61a099b" tvg-chno="1004" tvg-name="Go Wild" tvg-logo="https://provider-static.plex.tv/epg/cms/production/616ccdb3-bc16-4546-bfda-3102d114be5a/Go_Wild_Tilef0c5e75034912cf50d05c24ee0530aa8RDXFINAL.png" group-title="Discovery and Animals",1004 Go Wild
+#DESC:Wildlife | Nature and dinosaurs
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6615360a8423b8d7e61a099b/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84" tvg-chno="1005" tvg-name="Wildest Places" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d88193dd-489e-4dc8-8c54-04e154435ad3/Plex_MGTVWildest_Logo_DarkBackground_.png" group-title="Discovery and Animals",1005 Wildest Places
+#DESC:Wildlife | Wild places and their animals
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4edddb2fdec002c141135" tvg-chno="1006" tvg-name="Live African Safari" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="Discovery and Animals",1006 Live African Safari
+#DESC:Live wildlife | Out with the rangers in Africa, some of it live
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60d4edddb2fdec002c141135/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CA2100007GY" tvg-chno="1007" tvg-name="Brave Wilderness" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2100007GY_20261202T223335SQUARE.png" group-title="Discovery and Animals",1007 Brave Wilderness
+#DESC:Animals | Close calls, bites and stings
+https://jmp2.uk/stvp-CA2100007GY?f=.m3u8
+#EXTINF:-1 tvg-id="CA300017ZS" tvg-chno="1008" tvg-name="Bondi Vet" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA300017ZS_20260421T140708SQUARE.png" group-title="Discovery and Animals",1008 Bondi Vet
+#DESC:Animals | Vets and animal rescues
+https://jmp2.uk/stvp-CA300017ZS?f=.m3u8
+#EXTINF:-1 tvg-id="CABC2300001X9" tvg-chno="1009" tvg-name="Jack Hanna's Animals" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300001X9_20250523T232007SQUARE.png" group-title="Discovery and Animals",1009 Jack Hanna's Animals
+#DESC:Animals | Jack Hanna meets animals around the world
+https://jmp2.uk/stvp-CABC2300001X9?f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154" tvg-chno="1010" tvg-name="Adventure Earth" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1a5f2eb3-3df9-4ef7-af45-56ef0f7f44dd/Adventure_Earth_ChannelLogo_White_1500x1000_Tilman.png" group-title="Discovery and Animals",1010 Adventure Earth
+#DESC:Nature | Beautiful places and nature
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67291fdbc1edbd1509fb9d11" tvg-chno="1011" tvg-name="Evolution Earth" tvg-logo="https://provider-static.plex.tv/epg/cms/production/31571b22-1399-4d51-b979-a4600bb449ed/Evolution_Earth_WHITE_Logo_RDX.png" group-title="Discovery and Animals",1011 Evolution Earth
+#DESC:Nature | Nature and science
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67291fdbc1edbd1509fb9d11/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="69173ce8abd4703b27f71d44" tvg-chno="1012" tvg-name="Anthony Bourdain Parts Unknown" tvg-logo="https://images.pluto.tv/channels/69173ce8abd4703b27f71d44/colorLogoPNG_1763174482983.png" group-title="Discovery and Animals",1012 Anthony Bourdain Parts Unknown
+#DESC:Food and travel | Anthony Bourdain eats his way around the world
+https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65622eddb7d737841f30a4fd" tvg-chno="1013" tvg-name="BBC Travel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/66897ead-8625-455a-aaa9-2962f7c26315/BBC_TRAVEL_PLEX_BRAND_CHANNEL_Logo_Light_1500X1000_Caitlin_Schiffer.png" group-title="Discovery and Animals",1013 BBC Travel
+#DESC:Travel | BBC travel shows
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65622eddb7d737841f30a4fd/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-684c201a3496598cf4003fbc" tvg-chno="1014" tvg-name="PBS Travel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7498e884-3fc2-42a7-813d-8294e2ff22a6/PBS_Travel_Logo_Stacked_BLUEWhiteRDX.png" group-title="Discovery and Animals",1014 PBS Travel
+#DESC:Travel | Mostly trips around Europe
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-684c201a3496598cf4003fbc/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60a9d105d162b9002d05a60c" tvg-chno="1015" tvg-name="City Travel (Journy)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd5391da-8949-47b8-8d27-97c9b426ada0/US_STVP_JOURNY_Logo_1248x400_Colour_ForDarkBG_Primary_-_Brett_ShawRDX.png" group-title="Discovery and Animals",1015 City Travel (Journy)
+#DESC:Travel | Cities around the world
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60a9d105d162b9002d05a60c/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-666e10bece73ed6023b55a0d" tvg-chno="1016" tvg-name="Faraway Travel (Bon Voyage)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/10024466-b24a-4b09-8c5c-b51b9a9f7591/channel_logo_1500x1000_light.png.png" group-title="Discovery and Animals",1016 Faraway Travel (Bon Voyage)
+#DESC:Travel | Faraway places like Papua New Guinea and Ethiopia
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e10bece73ed6023b55a0d/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="62e9145ec07f2a00070e68dc" tvg-chno="1101" tvg-name="The Andy Griffith Show" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" group-title="Classic TV",1101 The Andy Griffith Show
+#DESC:Comedy | A small-town sheriff, his deputy and his young son
+https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
+#EXTINF:-1 tvg-id="6565fefdc917a50008485cc6" tvg-chno="1102" tvg-name="The Beverly Hillbillies" tvg-logo="https://images.pluto.tv/channels/6565fefdc917a50008485cc6/colorLogoPNG.png" group-title="Classic TV",1102 The Beverly Hillbillies
+#DESC:Comedy | A hillbilly family strikes oil and moves to Beverly Hills
+https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
+#EXTINF:-1 tvg-id="63a2f1dda0d69700078b7cba" tvg-chno="1103" tvg-name="I Love Lucy" tvg-logo="https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png" group-title="Classic TV",1103 I Love Lucy
+#DESC:Comedy | Lucy's crazy schemes drive her husband nuts
+https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8
+#EXTINF:-1 tvg-id="62e91384210bec0007ba714c" tvg-chno="1104" tvg-name="The Dick Van Dyke Show" tvg-logo="https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png" group-title="Classic TV",1104 The Dick Van Dyke Show
+#DESC:Comedy | A TV comedy writer, his wife and his funny co-workers
+https://jmp2.uk/plu-62e91384210bec0007ba714c.m3u8
+#EXTINF:-1 tvg-id="6a56adb02f9e0117d78f5b44" tvg-chno="1105" tvg-name="Hogan's Heroes" tvg-logo="https://images.pluto.tv/channels/6a56adb02f9e0117d78f5b44/colorLogoPNG_1784069707330.png" group-title="Classic TV",1105 Hogan's Heroes
+#DESC:Comedy | Laughs in a World War II prison camp
+https://jmp2.uk/plu-6a56adb02f9e0117d78f5b44.m3u8
+#EXTINF:-1 tvg-id="62e917b5e354cf0007b97a67" tvg-chno="1106" tvg-name="Happy Days" tvg-logo="https://images.pluto.tv/channels/62e917b5e354cf0007b97a67/colorLogoPNG.png" group-title="Classic TV",1106 Happy Days
+#DESC:Comedy | The Fonz and his friends in the 50s, plus Laverne & Shirley
+https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8
+#EXTINF:-1 tvg-id="5d81607ab737153ea3c1c80e" tvg-chno="1107" tvg-name="The Addams Family" tvg-logo="https://images.pluto.tv/channels/5d81607ab737153ea3c1c80e/colorLogoPNG.png" group-title="Classic TV",1107 The Addams Family
+#DESC:Comedy | The creepy, kooky family
+https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
+#EXTINF:-1 tvg-id="60f85644a9493e0007a1f035" tvg-chno="1108" tvg-name="Sanford and Son" tvg-logo="https://images.pluto.tv/channels/60f85644a9493e0007a1f035/colorLogoPNG_1759339662769.png" group-title="Classic TV",1108 Sanford and Son
+#DESC:Comedy | Comedies from the 70s and 80s, like Sanford and Son and The Jeffersons
+https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
+#EXTINF:-1 tvg-id="61325d18f5166c00081b84e0" tvg-chno="1109" tvg-name="All in the Family" tvg-logo="https://images.pluto.tv/channels/61325d18f5166c00081b84e0/colorLogoPNG.png" group-title="Classic TV",1109 All in the Family
+#DESC:Comedy | Archie Bunker, plus Mama's Family and The Brady Bunch
+https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
+#EXTINF:-1 tvg-id="62e91af00c43540007f2bb43" tvg-chno="1110" tvg-name="The Brady Bunch" tvg-logo="https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoPNG.png" group-title="Classic TV",1110 The Brady Bunch
+#DESC:Comedy | Family comedies: The Brady Bunch, The Odd Couple, That Girl
+https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
+#EXTINF:-1 tvg-id="6a56ae15bd858f210ae007fe" tvg-chno="1111" tvg-name="Old Country and Army Comedies" tvg-logo="https://images.pluto.tv/channels/6a56ae15bd858f210ae007fe/colorLogoPNG_1784069906159.png" group-title="Classic TV",1111 Old Country and Army Comedies
+#DESC:Comedy | Old country and army comedies, like Petticoat Junction and Gomer Pyle
+https://jmp2.uk/plu-6a56ae15bd858f210ae007fe.m3u8
+#EXTINF:-1 tvg-id="64ca723a2bc49300081a8966" tvg-chno="1112" tvg-name="Three's Company" tvg-logo="https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png" group-title="Classic TV",1112 Three's Company
+#DESC:Comedy | A man shares an apartment with two women
+https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
+#EXTINF:-1 tvg-id="62e9186f8b685d000773cf58" tvg-chno="1113" tvg-name="Taxi" tvg-logo="https://images.pluto.tv/channels/62e9186f8b685d000773cf58/colorLogoPNG.png" group-title="Classic TV",1113 Taxi
+#DESC:Comedy | The oddballs who drive for a New York cab company
+https://jmp2.uk/plu-62e9186f8b685d000773cf58.m3u8
+#EXTINF:-1 tvg-id="62bdb7f0db2eb30007376d4d" tvg-chno="1114" tvg-name="Cheers" tvg-logo="https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoPNG.png" group-title="Classic TV",1114 Cheers
+#DESC:Comedy | The regulars at a Boston bar
+https://jmp2.uk/plu-62bdb7f0db2eb30007376d4d.m3u8
+#EXTINF:-1 tvg-id="66bb3212fe11e5000883ea6b" tvg-chno="1115" tvg-name="Married with Children" tvg-logo="https://images.pluto.tv/channels/66bb3212fe11e5000883ea6b/colorLogoPNG.png" group-title="Classic TV",1115 Married with Children
+#DESC:Comedy | A grumpy shoe salesman and his family
+https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8
+#EXTINF:-1 tvg-id="5f7794a788d29000079d2f07" tvg-chno="1116" tvg-name="The Love Boat" tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" group-title="Classic TV",1116 The Love Boat
+#DESC:Comedy and romance | Life and love on a cruise ship
+https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141123" tvg-chno="1117" tvg-name="Johnny Carson" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/johnnycarsontv_logo_dark.png" group-title="Classic TV",1117 Johnny Carson
+#DESC:Talk show | Old Tonight Show episodes
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141123/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="707e6e216be8369fb30f6960f8cf667e" tvg-chno="1118" tvg-name="Ed Sullivan" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/707e6e216be8369fb30f6960f8cf667e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1731437958811_Ed_Sullivan-HUD-Logo.png" group-title="Classic TV",1118 Ed Sullivan
+#DESC:Variety show | Music and comedy from the 50s and 60s
+https://jmp2.uk/rok-707e6e216be8369fb30f6960f8cf667e.m3u8
+#EXTINF:-1 tvg-id="68d25c623175a2780d051d3a" tvg-chno="1119" tvg-name="Carol Burnett and Friends" tvg-logo="https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png" group-title="Classic TV",1119 Carol Burnett and Friends
+#DESC:Variety show | Carol Burnett, Ed Sullivan, Johnny Carson
+https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
+#EXTINF:-1 tvg-id="5efbd39f8c4ce900075d7698" tvg-chno="1120" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="Classic TV",1120 Star Trek
+#DESC:Science fiction | Captain Kirk and Mr. Spock explore space
+https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
+#EXTINF:-1 tvg-id="67352ed93a61d4000881f9fa" tvg-chno="1121" tvg-name="The Twilight Zone" tvg-logo="https://images.pluto.tv/channels/67352ed93a61d4000881f9fa/colorLogoPNG_1732662672508.png" group-title="Classic TV",1121 The Twilight Zone
+#DESC:Science fiction | Strange stories with a twist
+https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
+#EXTINF:-1 tvg-id="6874ad743ffa5e0c917f6e20" tvg-chno="1122" tvg-name="The Outer Limits" tvg-logo="https://images.pluto.tv/channels/6874ad743ffa5e0c917f6e20/colorLogoPNG_1758877093392.png" group-title="Classic TV",1122 The Outer Limits
+#DESC:Science fiction | Strange science fiction stories
+https://jmp2.uk/plu-6874ad743ffa5e0c917f6e20.m3u8
+#EXTINF:-1 tvg-id="62bdad934d73d50007a82472" tvg-chno="1123" tvg-name="Classic Doctor Who" tvg-logo="https://images.pluto.tv/channels/62bdad934d73d50007a82472/colorLogoPNG.png" group-title="Classic TV",1123 Classic Doctor Who
+#DESC:Science fiction | The original Doctors
+https://jmp2.uk/plu-62bdad934d73d50007a82472.m3u8
+#EXTINF:-1 tvg-id="5f15e3cccf49290007053c67" tvg-chno="1124" tvg-name="Old TV Dramas" tvg-logo="https://images.pluto.tv/channels/5f15e3cccf49290007053c67/colorLogoPNG.png" group-title="Classic TV",1124 Old TV Dramas
+#DESC:Drama | Old drama and adventure shows, like The Fugitive
+https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf" tvg-chno="1125" tvg-name="Highway to Heaven" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2fb512c1-2609-47fb-848c-35b3fc1caf1a/FilmRise_HighwayToHeaven_Logo_Color_StackedRDX.png" group-title="Classic TV",1125 Highway to Heaven
+#DESC:Drama | Michael Landon as an angel
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CABB19000010Y" tvg-chno="1126" tvg-name="Family Movies and Shows" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB19000010Y_20261216T005837SQUARE.png" group-title="Classic TV",1126 Family Movies and Shows
+#DESC:Family mix | Easygoing old westerns, comedies and movies for the whole family
+https://jmp2.uk/stvp-CABB19000010Y?f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c874" tvg-chno="1127" tvg-name="Old TV Shows (FilmRise)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5afbac06-0369-49b8-bc1e-8d599f857b03/FilmRise_ClassicTV_1500x1000_Dark_Logo.png" group-title="Classic TV",1127 Old TV Shows (FilmRise)
+#DESC:Mixed old shows | Old comedies and westerns, like The Beverly Hillbillies
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c874/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141127" tvg-chno="1128" tvg-name="Old Variety Shows (Shout! TV)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/390674f3-43ef-4f52-95f9-0fdabd9b0269/S_TV_Logo_DARKRDX_2023__1_.png" group-title="Classic TV",1128 Old Variety Shows (Shout! TV)
+#DESC:Mixed old shows | Old comedy and variety shows, like Carol Burnett
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141127/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="5812bfbe4ced4f7b601b12e6" tvg-chno="1129" tvg-name="Old Game Shows (BUZZR)" tvg-logo="https://images.pluto.tv/channels/5812bfbe4ced4f7b601b12e6/colorLogoPNG.png" group-title="Classic TV",1129 Old Game Shows (BUZZR)
+#DESC:Game shows | Match Game, Password, Card Sharks, Family Feud
+https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1130" tvg-name="Old TV Shows 2 (TVS Nostalgia)" tvg-logo="https://jackiehex.github.io/daryltv/logos/old-tv-2.png" group-title="Classic TV",1130 Old TV Shows 2 (TVS Nostalgia)
+#DESC:Mixed old shows | TV shows from years ago
+https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1131" tvg-name="Old TV Shows 3 (TVS Vintage)" tvg-logo="https://jackiehex.github.io/daryltv/logos/old-tv-3.png" group-title="Classic TV",1131 Old TV Shows 3 (TVS Vintage)
+#DESC:Mixed old shows | More TV shows from years ago
+https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1132" tvg-name="Old TV Shows 4 (TVS Flashback)" tvg-logo="https://jackiehex.github.io/daryltv/logos/old-tv-4.png" group-title="Classic TV",1132 Old TV Shows 4 (TVS Flashback)
+#DESC:Mixed old shows | More TV shows from years ago
+https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9" tvg-chno="1133" tvg-name="Stargate" tvg-logo="https://provider-static.plex.tv/epg/cms/production/02ebeb10-ab05-461f-b571-dbb297023b64/Stargate_logo_dark_-_Carl_HoffeldeRDXr.png" group-title="Classic TV",1133 Stargate
+#DESC:Science fiction | Soldiers step through a gate to other planets
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CAAJ3400006QE" tvg-chno="1134" tvg-name="Red Green Show" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400006QE_20260421T140219SQUARE.png" group-title="Classic TV",1134 Red Green Show
+#DESC:Comedy | The Canadian handyman who fixes it all with duct tape
+https://jmp2.uk/stvp-CAAJ3400006QE?f=.m3u8
+#EXTINF:-1 tvg-id="fac7a914e241bef68c80c2f6e549458e" tvg-chno="1135" tvg-name="ALF" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/fac7a914e241bef68c80c2f6e549458e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1786973976928_alf_logo_hud.png" group-title="Classic TV",1135 ALF
+#DESC:Comedy | A wisecracking alien lives with a family
+https://jmp2.uk/rok-fac7a914e241bef68c80c2f6e549458e.m3u8
+#EXTINF:-1 tvg-id="efdf5e2effd5aa4cee1792593d9cc629" tvg-chno="1136" tvg-name="70s and 80s Comedies" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/efdf5e2effd5aa4cee1792593d9cc629/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794255206217_great_comedy_logo_hud.png" group-title="Classic TV",1136 70s and 80s Comedies
+#DESC:Comedy | Good Times, Diff'rent Strokes, The Jeffersons
+https://jmp2.uk/rok-efdf5e2effd5aa4cee1792593d9cc629.m3u8
+#EXTINF:-1 tvg-id="62e920403bd6940007fb68b8" tvg-chno="1137" tvg-name="Family Ties" tvg-logo="https://images.pluto.tv/channels/62e920403bd6940007fb68b8/colorLogoPNG.png" group-title="Classic TV",1137 Family Ties
+#DESC:Comedy | 80s family comedy with Michael J. Fox
+https://jmp2.uk/plu-62e920403bd6940007fb68b8.m3u8
+#EXTINF:-1 tvg-id="638e11951177840007fdd6b2" tvg-chno="1138" tvg-name="British Comedy" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" group-title="Classic TV",1138 British Comedy
+#DESC:Comedy | Monty Python and other British laughs
+https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
+#EXTINF:-1 tvg-id="643f03b9d8436e0008edf021" tvg-chno="1139" tvg-name="Old Family Feud" tvg-logo="https://images.pluto.tv/channels/643f03b9d8436e0008edf021/colorLogoPNG.png" group-title="Classic TV",1139 Old Family Feud
+#DESC:Game show | Old episodes of Family Feud
+https://jmp2.uk/plu-643f03b9d8436e0008edf021.m3u8
+#EXTINF:-1 tvg-id="5dc2c00abfed110009d97243" tvg-chno="1140" tvg-name="Sherlock Holmes" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" group-title="Classic TV",1140 Sherlock Holmes
+#DESC:Mystery | Old Sherlock Holmes shows and movies
+https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
+#EXTINF:-1 tvg-id="9349c516ca6456b9b5ed7e20cb1c1384" tvg-chno="1141" tvg-name="Old Saturday Night Live" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9349c516ca6456b9b5ed7e20cb1c1384/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1758302529388_snlvault_260x147_HUD.png" group-title="Classic TV",1141 Old Saturday Night Live
+#DESC:Comedy | Old Saturday Night Live sketches
+https://jmp2.uk/rok-9349c516ca6456b9b5ed7e20cb1c1384.m3u8
+#EXTINF:-1 tvg-id="561c5b0dada51f8004c4d855" tvg-chno="1201" tvg-name="50s and 60s Movies" tvg-logo="https://images.pluto.tv/channels/561c5b0dada51f8004c4d855/colorLogoPNG_1759790242932.png" group-title="Movies",1201 50s and 60s Movies
+#DESC:Old movies | Movies from the 50s and 60s: science fiction, Elvis and comedies
+https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1202" tvg-name="50s to 70s Movies" tvg-logo="https://jackiehex.github.io/daryltv/logos/50s-70s-movies.png" group-title="Movies",1202 50s to 70s Movies
+#DESC:Old movies | Hollywood classics from the 50s to the 70s: car chases, mysteries and monsters
+https://live-manifest.production-public.tubi.io/live/c9a11be6-98bc-4a1b-a8f0-6236bffa7286/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1203" tvg-name="70s to 90s Hit Movies" tvg-logo="https://jackiehex.github.io/daryltv/logos/70s-90s-hits.png" group-title="Movies",1203 70s to 90s Hit Movies
+#DESC:Hit movies | Well-known movies from the 70s, 80s and 90s
+https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1204" tvg-name="Old Movies (TVS Classic)" tvg-logo="https://jackiehex.github.io/daryltv/logos/old-movies.png" group-title="Movies",1204 Old Movies (TVS Classic)
+#DESC:Old movies | Old movies from the black-and-white days on
+https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1205" tvg-name="Old Movies 2 (TVS Nostalgia)" tvg-logo="https://jackiehex.github.io/daryltv/logos/old-movies-2.png" group-title="Movies",1205 Old Movies 2 (TVS Nostalgia)
+#DESC:Old movies | More old movies from years ago
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
+#EXTINF:-1 tvg-id="65031534d545e9000881ed10" tvg-chno="1206" tvg-name="Old British Movies" tvg-logo="https://images.pluto.tv/channels/65031534d545e9000881ed10/colorLogoPNG.png" group-title="Movies",1206 Old British Movies
+#DESC:Old movies | British movies from long ago
+https://jmp2.uk/plu-65031534d545e9000881ed10.m3u8
+#EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-chno="1207" tvg-name="Drive-In Movies" tvg-logo="https://i.imgur.com/OR9APjb.png" group-title="Movies",1207 Drive-In Movies
+#DESC:Drive-in movies | Old low-budget movies, the kind that played at the drive-in
+https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
+#EXTINF:-1 tvg-id="none-DriveInMovieChannel1080p" tvg-chno="1208" tvg-name="Drive-In Movies 2" tvg-logo="https://jackiehex.github.io/daryltv/logos/drive-in-2.png" group-title="Movies",1208 Drive-In Movies 2
+#DESC:Drive-in movies | More old low-budget drive-in movies
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4eddbb2fdec002c141133" tvg-chno="1209" tvg-name="Bad Movies with Jokes (MST3K)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/mst3k_logo_dark.png" group-title="Movies",1209 Bad Movies with Jokes (MST3K)
+#DESC:Comedy | Terrible old movies with jokes over top
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60d4eddbb2fdec002c141133/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06" tvg-chno="1210" tvg-name="Science Fiction Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a082f488-9d7e-4e89-be52-4b7e5c8d91d3/FilmRise_SciFi_1500x1000_Light_Logo.png" group-title="Movies",1210 Science Fiction Movies
+#DESC:Science fiction | Low-budget science fiction: giant creatures, mutants and space
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CAAJ1700002PA" tvg-chno="1211" tvg-name="Shark and Monster Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ1700002PA_20261125T194442SQUARE.png" group-title="Movies",1211 Shark and Monster Movies
+#DESC:Monster movies | Low-budget sharks, monsters and disasters
+https://jmp2.uk/stvp-CAAJ1700002PA?f=.m3u8
+#EXTINF:-1 tvg-id="64a3d96f060e830008af6745" tvg-chno="1212" tvg-name="Newer Hollywood Movies" tvg-logo="https://images.pluto.tv/channels/64a3d96f060e830008af6745/colorLogoPNG.png" group-title="Movies",1212 Newer Hollywood Movies
+#DESC:Newer movies | Newer Hollywood movies: thrillers, action and horror
+https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+#EXTINF:-1 tvg-id="691e0561e32eb094b835c418" tvg-chno="1213" tvg-name="Newer Movies (Fresh)" tvg-logo="https://images.pluto.tv/channels/691e0561e32eb094b835c418/colorLogoPNG_1765876969706.png" group-title="Movies",1213 Newer Movies (Fresh)
+#DESC:Newer movies | Newer movies of every kind
+https://jmp2.uk/plu-691e0561e32eb094b835c418.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65ddf33c7e7be0a1106cd1bb" tvg-chno="1214" tvg-name="Mixed Movies (FilmRise)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/15ec663b-70d0-450c-9cfa-c22eab2b1cd5/FilmRise_FreeMovies_1500x1000_logo_light.png" group-title="Movies",1214 Mixed Movies (FilmRise)
+#DESC:Mixed movies | A mix of older and lesser-known movies of every kind
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33c7e7be0a1106cd1bb/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5efe1de7e0b3f5003f5d9f8e" tvg-chno="1215" tvg-name="Action and Drama Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/87658f08-b42f-4fff-b2d6-b729fd2dae71/Plex_GravitasMovies_DarkBackground.png" group-title="Movies",1215 Action and Drama Movies
+#DESC:Action and drama | Smaller action movies, thrillers and dramas
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5efe1de7e0b3f5003f5d9f8e/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5fd115bab7ef8d002dcf181d" tvg-chno="1216" tvg-name="Mixed Movies 2 (24 Hour)" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/24hrfreemovies_logo_dark.png" group-title="Movies",1216 Mixed Movies 2 (24 Hour)
+#DESC:Mixed movies | Low-budget movies of all kinds
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fd115bab7ef8d002dcf181d/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="673247127d5da5000817b4d6" tvg-chno="1217" tvg-name="Big Hit Movies" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="Movies",1217 Big Hit Movies
+#DESC:Hit movies | Popular Hollywood movies, like Kill Bill
+https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8
+#EXTINF:-1 tvg-id="5ba3fb9c4b078e0f37ad34e8" tvg-chno="1218" tvg-name="Spotlight Movies" tvg-logo="https://images.pluto.tv/channels/5ba3fb9c4b078e0f37ad34e8/colorLogoPNG.png" group-title="Movies",1218 Spotlight Movies
+#DESC:Hit movies | Well-known Hollywood movies, like Any Given Sunday
+https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8
+#EXTINF:-1 tvg-id="68fbf8101d26140175db8b58" tvg-chno="1219" tvg-name="Movie Series Back to Back" tvg-logo="https://images.pluto.tv/channels/68fbf8101d26140175db8b58/colorLogoPNG_1762383685562.png" group-title="Movies",1219 Movie Series Back to Back
+#DESC:Hit movies | A whole movie series in a row, like The Godfather
+https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
+#EXTINF:-1 tvg-id="64b585f84ea480000838e446" tvg-chno="1220" tvg-name="Big Star Movies" tvg-logo="https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoPNG_1785343035531.png" group-title="Movies",1220 Big Star Movies
+#DESC:Hit movies | Movies with big stars, like Pulp Fiction
+https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
+#EXTINF:-1 tvg-id="5f4d86f519358a00072b978e" tvg-chno="1221" tvg-name="90s Movies" tvg-logo="https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png" group-title="Movies",1221 90s Movies
+#DESC:Hit movies | Hollywood hits from the 90s
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65bd5a538314c24e11553543" tvg-chno="1222" tvg-name="90s Movies and Shows" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4392e3498bf21c45694aaaf985328ba2.png" group-title="Movies",1222 90s Movies and Shows
+#DESC:Movies and series | Movies and TV shows from the 90s
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65bd5a538314c24e11553543/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="62ba60f059624e000781c436" tvg-chno="1223" tvg-name="2000s Movies" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies",1223 2000s Movies
+#DESC:Hit movies | Hits from 2000 on, like Gladiator and Troy
+https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
+#EXTINF:-1 tvg-id="5cb0cae7a461406ffe3f5213" tvg-chno="1224" tvg-name="Paramount Movies" tvg-logo="https://images.pluto.tv/channels/5cb0cae7a461406ffe3f5213/colorLogoPNG.png" group-title="Movies",1224 Paramount Movies
+#DESC:Hit movies | Movies from the Paramount studio, with plenty of comedies
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+#EXTINF:-1 tvg-id="d32267711c6a5cf36520716c96b5b3fa" tvg-chno="1225" tvg-name="Movie Hub" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d32267711c6a5cf36520716c96b5b3fa/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1741793656039_Movie_Hub_260x147.png" group-title="Movies",1225 Movie Hub
+#DESC:Hit movies | Well-known movies of every kind
+https://jmp2.uk/rok-d32267711c6a5cf36520716c96b5b3fa.m3u8
+#EXTINF:-1 tvg-id="GB2600018PD" tvg-chno="1226" tvg-name="Top Movies (Rakuten)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2600018PD_20250107T031259SQUARE.png" group-title="Movies",1226 Top Movies (Rakuten)
+#DESC:Hit movies | Well-known movies, like Million Dollar Baby
+https://jmp2.uk/stvp-GB2600018PD?f=.m3u8
+#EXTINF:-1 tvg-id="6aa043fe0c9f5239c2c508c2" tvg-chno="1227" tvg-name="New Release Movies" tvg-logo="https://images.pluto.tv/channels/6aa043fe0c9f5239c2c508c2/colorLogoPNG_1790615745625.png" group-title="Movies",1227 New Release Movies
+#DESC:Newer movies | Newer action movies and thrillers
+https://jmp2.uk/plu-6aa043fe0c9f5239c2c508c2.m3u8
+#EXTINF:-1 tvg-id="5ad8d3a31b95267e225e4e09" tvg-chno="1228" tvg-name="Mixed Movies 3 (Pluto UK)" tvg-logo="https://images.pluto.tv/channels/5ad8d3a31b95267e225e4e09/colorLogoPNG.png" group-title="Movies",1228 Mixed Movies 3 (Pluto UK)
+#DESC:Mixed movies | Comedies and dramas from the British channel
+https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+#EXTINF:-1 tvg-id="GBBC900007Q5" tvg-chno="1229" tvg-name="Great! Movies (UK)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png" group-title="Movies",1229 Great! Movies (UK)
+#DESC:Mixed movies | British movie channel with thrillers and action
+https://jmp2.uk/stvp-GBBC900007Q5?f=.m3u8
+#EXTINF:-1 tvg-id="GBAJ400045P5" tvg-chno="1230" tvg-name="Popflix Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png" group-title="Movies",1230 Popflix Movies
+#DESC:Mixed movies | Action, thrillers and dramas, like 16 Blocks
+https://jmp2.uk/stvp-GBAJ400045P5?f=.m3u8
+#EXTINF:-1 tvg-id="GB2600012R3" tvg-chno="1231" tvg-name="Drama Movies (Rakuten)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2600012R3_20260707T052032SQUARE.png" group-title="Movies",1231 Drama Movies (Rakuten)
+#DESC:Drama | Serious movies about people and their lives
+https://jmp2.uk/stvp-GB2600012R3?f=.m3u8
+#EXTINF:-1 tvg-id="62ea3d24b8e02600071fa296" tvg-chno="1232" tvg-name="Comedy Movies (Pluto)" tvg-logo="https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png" group-title="Movies",1232 Comedy Movies (Pluto)
+#DESC:Comedy | Funny movies from different years
+https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
+#EXTINF:-1 tvg-id="GB2600020OP" tvg-chno="1233" tvg-name="Comedy Movies 2 (Rakuten)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2600020OP_20260707T052017SQUARE.png" group-title="Movies",1233 Comedy Movies 2 (Rakuten)
+#DESC:Comedy | More funny movies
+https://jmp2.uk/stvp-GB2600020OP?f=.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="1234" tvg-name="Comet" tvg-logo="https://jackiehex.github.io/daryltv/logos/comet.png" group-title="Movies",1234 Comet
+#DESC:Science fiction | Science fiction movies and shows
+https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
+#EXTINF:-1 tvg-id="6675c88da1d7ad00084762cb" tvg-chno="1235" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6675c88da1d7ad00084762cb/colorLogoPNG.png" group-title="Movies",1235 Star Trek Movies
+#DESC:Science fiction | The Star Trek movies back to back
+https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
+#EXTINF:-1 tvg-id="5dc02a44a9518600094273ac" tvg-chno="1236" tvg-name="Science Fiction Movies 2" tvg-logo="https://images.pluto.tv/channels/5dc02a44a9518600094273ac/colorLogoPNG.png" group-title="Movies",1236 Science Fiction Movies 2
+#DESC:Science fiction | Space, robots and time travel
+https://jmp2.uk/plu-5dc02a44a9518600094273ac.m3u8
+#EXTINF:-1 tvg-id="65a9b20f0c7ff50008d3a3b6" tvg-chno="1301" tvg-name="Old Monster Shows and Movies" tvg-logo="https://images.pluto.tv/channels/65a9b20f0c7ff50008d3a3b6/colorLogoPNG.png" group-title="Horror",1301 Old Monster Shows and Movies
+#DESC:Old horror | Funny old monster shows and movies, like The Munsters
+https://jmp2.uk/plu-65a9b20f0c7ff50008d3a3b6.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6351991cccee3e1547a8831e" tvg-chno="1302" tvg-name="Old and Cult Horror" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9043fa4d-851d-4cca-bc0c-ae48981b91ad/ScreamFactoryTV_logo_light_-_Paige_Sherman.png" group-title="Horror",1302 Old and Cult Horror
+#DESC:Old horror | Old and cult horror, from black-and-white vampires to the 80s
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6351991cccee3e1547a8831e/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="CA35000044I" tvg-chno="1303" tvg-name="70s and 80s Horror" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000044I_20260303T094706SQUARE.png" group-title="Horror",1303 70s and 80s Horror
+#DESC:70s and 80s horror | Horror from the 70s and 80s: zombies, demons and slashers
+https://jmp2.uk/stvp-CA35000044I?f=.m3u8
+#EXTINF:-1 tvg-id="569546031a619b8f07ce6e25" tvg-chno="1304" tvg-name="Famous Horror Movies" tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" group-title="Horror",1304 Famous Horror Movies
+#DESC:Horror movies | The big-name horror movies from the 70s and 80s, like The Exorcist
+https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
+#EXTINF:-1 tvg-id="62ea3f8a38acc80007072d26" tvg-chno="1305" tvg-name="Horror Movies" tvg-logo="https://images.pluto.tv/channels/62ea3f8a38acc80007072d26/colorLogoPNG.png" group-title="Horror",1305 Horror Movies
+#DESC:Horror movies | Horror movies and scary TV shows, old and new
+https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
+#EXTINF:-1 tvg-id="612cda102f5f18000705e0bf" tvg-chno="1306" tvg-name="Horror Movies 2" tvg-logo="https://images.pluto.tv/channels/612cda102f5f18000705e0bf/colorLogoPNG.png" group-title="Horror",1306 Horror Movies 2
+#DESC:Horror movies | More horror: zombies, werewolves and aliens
+https://jmp2.uk/plu-612cda102f5f18000705e0bf.m3u8
+#EXTINF:-1 tvg-id="5c6dc88fcd232425a6e0f06e" tvg-chno="1307" tvg-name="Slasher Movies" tvg-logo="https://images.pluto.tv/channels/5c6dc88fcd232425a6e0f06e/colorLogoPNG.png" group-title="Horror",1307 Slasher Movies
+#DESC:Very scary and gory | Slashers, masked killers and plenty of blood
+https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-641db53c2f7a0fca29488c99" tvg-chno="1308" tvg-name="Low-Budget Horror (Screambox)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9bcf51d4-22a5-4271-9445-21f38e29cf57/scream_box_tv_rdx.png" group-title="Horror",1308 Low-Budget Horror (Screambox)
+#DESC:Low-budget horror | Low-budget horror: killer puppets, monsters and gore
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-641db53c2f7a0fca29488c99/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-621674502c2627c068e73ada" tvg-chno="1309" tvg-name="Horror Movies 3 (FrightFlix)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/889dcf7a-99ec-425f-8044-087c84e8eefc/FrightFlix_logo_dark.png" group-title="Horror",1309 Horror Movies 3 (FrightFlix)
+#DESC:Horror movies | Horror movies all day and night
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-621674502c2627c068e73ada/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-621671d05abdd3d5556a1baf" tvg-chno="1310" tvg-name="Horror Movies 4" tvg-logo="https://provider-static.plex.tv/epg/cms/production/945765a1-a848-4105-bf4d-5c27192e79ed/WatchitScream_logo_dark.png" group-title="Horror",1310 Horror Movies 4
+#DESC:Horror movies | More horror movies, all day and night
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-621671d05abdd3d5556a1baf/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq&f=.m3u8
+#EXTINF:-1 tvg-id="349e0f0840cf21b888bff327b41a2413" tvg-chno="1311" tvg-name="Newer Horror (Shudder)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/349e0f0840cf21b888bff327b41a2413/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1734485619426_SHUD_FastChanel_Roku_Image_HUD2BillWatts_.png" group-title="Horror",1311 Newer Horror (Shudder)
+#DESC:Newer horror | Newer horror: ghosts, killers and creepy stories
+https://jmp2.uk/rok-349e0f0840cf21b888bff327b41a2413.m3u8
