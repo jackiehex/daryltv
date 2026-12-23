@@ -1,0 +1,32 @@
+# Rebuilds the Daryl TV show-time guide and saves it on the "guide" branch.
+name: Update TV guide
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: guide
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 make_guide.py
+      - name: Save the guide
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          AGE=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          if [ "$AGE" -ge 45 ]; then
+            git commit --allow-empty -m "Keep the guide updates switched on"
+            git push
+          fi
+          mkdir /tmp/guide && cp epg.xml /tmp/guide/ && cd /tmp/guide
+          git init -q -b guide
+          git -c user.name=guide -c user.email=guide@users.noreply.github.com add epg.xml
+          git -c user.name=guide -c user.email=guide@users.noreply.github.com commit -qm "TV guide"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" guide
